@@ -127,22 +127,22 @@
 <rect x="2341.81" y="70.71" width="26.00" height="419.29" fill="#7570b3"/>
 <text x="2354.81" y="62.71" font-size="9" fill="#7570b3" text-anchor="middle">99.8%</text>
 <line x1="2327.81" y1="490" x2="2327.81" y2="496" stroke="#333" stroke-width="1"/>
-<text x="162.19" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 162.19 630)">psalms_in_paragraphs | paragraph_aware | n7_a50_m5_df2-100_g600</text>
-<text x="306.56" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 306.56 630)">psalms_in_paragraphs | paragraph_aware | n25_a50_m5_df2-100_g300</text>
-<text x="450.94" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 450.94 630)">psalms_in_paragraphs | strict_source | n7_a50_m5_df2-100_g600</text>
-<text x="595.31" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 595.31 630)">psalms_in_paragraphs | strict_source | n25_a50_m5_df2-100_g300</text>
-<text x="739.69" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 739.69 630)">psalms_in_psalms | paragraph_aware | n7_a50_m5_df2-100_g600</text>
-<text x="884.06" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 884.06 630)">psalms_in_psalms | paragraph_aware | n25_a50_m5_df2-100_g300</text>
-<text x="1028.44" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1028.44 630)">psalms_in_psalms | strict_source | n7_a50_m5_df2-100_g600</text>
-<text x="1172.81" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1172.81 630)">psalms_in_psalms | strict_source | n25_a50_m5_df2-100_g300</text>
-<text x="1317.19" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1317.19 630)">verses_in_paragraphs | paragraph_aware | n7_a50_m5_df2-100_g600</text>
-<text x="1461.56" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1461.56 630)">verses_in_paragraphs | paragraph_aware | n25_a50_m5_df2-100_g300</text>
-<text x="1605.94" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1605.94 630)">verses_in_paragraphs | strict_source | n7_a50_m5_df2-100_g600</text>
-<text x="1750.31" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1750.31 630)">verses_in_paragraphs | strict_source | n25_a50_m5_df2-100_g300</text>
-<text x="1894.69" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1894.69 630)">verses_in_psalms | paragraph_aware | n7_a50_m5_df2-100_g600</text>
-<text x="2039.06" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 2039.06 630)">verses_in_psalms | paragraph_aware | n25_a50_m5_df2-100_g300</text>
-<text x="2183.44" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 2183.44 630)">verses_in_psalms | strict_source | n7_a50_m5_df2-100_g600</text>
-<text x="2327.81" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 2327.81 630)">verses_in_psalms | strict_source | n25_a50_m5_df2-100_g300</text>
+<text x="162.19" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 162.19 518)">psalms_in_paragraphs | paragraph_aware | n7_a50_m5_df2-100_g600</text>
+<text x="306.56" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 306.56 518)">psalms_in_paragraphs | paragraph_aware | n25_a50_m5_df2-100_g300</text>
+<text x="450.94" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 450.94 518)">psalms_in_paragraphs | strict_source | n7_a50_m5_df2-100_g600</text>
+<text x="595.31" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 595.31 518)">psalms_in_paragraphs | strict_source | n25_a50_m5_df2-100_g300</text>
+<text x="739.69" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 739.69 518)">psalms_in_psalms | paragraph_aware | n7_a50_m5_df2-100_g600</text>
+<text x="884.06" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 884.06 518)">psalms_in_psalms | paragraph_aware | n25_a50_m5_df2-100_g300</text>
+<text x="1028.44" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1028.44 518)">psalms_in_psalms | strict_source | n7_a50_m5_df2-100_g600</text>
+<text x="1172.81" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1172.81 518)">psalms_in_psalms | strict_source | n25_a50_m5_df2-100_g300</text>
+<text x="1317.19" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1317.19 518)">verses_in_paragraphs | paragraph_aware | n7_a50_m5_df2-100_g600</text>
+<text x="1461.56" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1461.56 518)">verses_in_paragraphs | paragraph_aware | n25_a50_m5_df2-100_g300</text>
+<text x="1605.94" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1605.94 518)">verses_in_paragraphs | strict_source | n7_a50_m5_df2-100_g600</text>
+<text x="1750.31" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1750.31 518)">verses_in_paragraphs | strict_source | n25_a50_m5_df2-100_g300</text>
+<text x="1894.69" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1894.69 518)">verses_in_psalms | paragraph_aware | n7_a50_m5_df2-100_g600</text>
+<text x="2039.06" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 2039.06 518)">verses_in_psalms | paragraph_aware | n25_a50_m5_df2-100_g300</text>
+<text x="2183.44" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 2183.44 518)">verses_in_psalms | strict_source | n7_a50_m5_df2-100_g600</text>
+<text x="2327.81" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 2327.81 518)">verses_in_psalms | strict_source | n25_a50_m5_df2-100_g300</text>
 <rect x="90" y="38" width="16" height="10" fill="#2e8b57"/>
 <text x="112.00" y="48.00" font-size="11" fill="#333">TP</text>
 <rect x="190" y="38" width="16" height="10" fill="#d62728"/>

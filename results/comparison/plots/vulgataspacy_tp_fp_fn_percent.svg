@@ -106,19 +106,19 @@
 <rect x="1921.31" y="340.31" width="26.00" height="149.69" fill="#7570b3"/>
 <text x="1934.31" y="332.31" font-size="9" fill="#7570b3" text-anchor="middle">35.6%</text>
 <line x1="1907.31" y1="490" x2="1907.31" y2="496" stroke="#333" stroke-width="1"/>
-<text x="162.69" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 162.69 630)">verses_in_quotations | sent | thr0.20</text>
-<text x="308.08" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 308.08 630)">verses_in_quotations | sent | thr0.20</text>
-<text x="453.46" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 453.46 630)">verses_in_quotations | sent | thr0.30</text>
-<text x="598.85" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 598.85 630)">verses_in_quotations | sent | thr0.30</text>
-<text x="744.23" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 744.23 630)">verses_in_quotations | sent | thr0.40</text>
-<text x="889.62" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 889.62 630)">verses_in_quotations | sent | thr0.40</text>
-<text x="1035.00" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1035.00 630)">verses_in_quotations | sent | thr0.50</text>
-<text x="1180.38" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1180.38 630)">verses_in_quotations | sent | thr0.50</text>
-<text x="1325.77" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1325.77 630)">verses_in_quotations | sent | thr0.60</text>
-<text x="1471.15" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1471.15 630)">verses_in_quotations | sent | thr0.60</text>
-<text x="1616.54" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1616.54 630)">verses_in_quotations | sent | thr0.70</text>
-<text x="1761.92" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1761.92 630)">verses_in_quotations | sent | thr0.70</text>
-<text x="1907.31" y="630" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1907.31 630)">verses_in_quotations | sent | thr0.80</text>
+<text x="162.69" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 162.69 518)">verses_in_quotations | sent | thr0.20</text>
+<text x="308.08" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 308.08 518)">verses_in_quotations | sent | thr0.20</text>
+<text x="453.46" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 453.46 518)">verses_in_quotations | sent | thr0.30</text>
+<text x="598.85" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 598.85 518)">verses_in_quotations | sent | thr0.30</text>
+<text x="744.23" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 744.23 518)">verses_in_quotations | sent | thr0.40</text>
+<text x="889.62" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 889.62 518)">verses_in_quotations | sent | thr0.40</text>
+<text x="1035.00" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1035.00 518)">verses_in_quotations | sent | thr0.50</text>
+<text x="1180.38" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1180.38 518)">verses_in_quotations | sent | thr0.50</text>
+<text x="1325.77" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1325.77 518)">verses_in_quotations | sent | thr0.60</text>
+<text x="1471.15" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1471.15 518)">verses_in_quotations | sent | thr0.60</text>
+<text x="1616.54" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1616.54 518)">verses_in_quotations | sent | thr0.70</text>
+<text x="1761.92" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1761.92 518)">verses_in_quotations | sent | thr0.70</text>
+<text x="1907.31" y="518" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 1907.31 518)">verses_in_quotations | sent | thr0.80</text>
 <rect x="90" y="38" width="16" height="10" fill="#2e8b57"/>
 <text x="112.00" y="48.00" font-size="11" fill="#333">TP</text>
 <rect x="190" y="38" width="16" height="10" fill="#d62728"/>
