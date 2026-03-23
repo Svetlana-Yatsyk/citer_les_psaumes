@@ -1,0 +1,2636 @@
+[
+  {
+    "uid": -438392592018121511,
+    "cluster": "-438392592018121511_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 57,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_2:10",
+    "series": "ref_psalms",
+    "text": "Et nunc reges intelligite erudimini qui iudicatis terram."
+  },
+  {
+    "uid": 1498719211381444675,
+    "cluster": "-438392592018121511_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 179,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -438392592018121511,
+        "begin": 0,
+        "end": 57
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_2:10_id7858",
+    "series": "distinctiones",
+    "text": "Secundo malitiam eius ut ipsam castiget, sic medicus uult intelligere infirmitatem pacientis ut sanet eum. Ps. {2}:10: Et nunc reges intelligite , erudimini qui iudicatis terram ."
+  },
+  {
+    "uid": 8226120462386927055,
+    "cluster": "8226120462386927055_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 71,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_25:10",
+    "series": "ref_psalms",
+    "text": "In quorum manibus iniquitates sunt dextera eorum repleta est muneribus."
+  },
+  {
+    "uid": -2677879000347769052,
+    "cluster": "8226120462386927055_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 1007,
+    "end": 1379,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 8226120462386927055,
+        "begin": 0,
+        "end": 71
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_25:10_higden-dist-p-505x1sV8",
+    "series": "distinctiones",
+    "text": "r oriens et signat proficientem et talis quamuis extendat manum ad bona opera Phares tamen qui interpretur diuisio. Racio moralis secundum Doctores est quare Zaram non exiuit quia habuit manum ligatam per obstetricem in signum quod secundum bonam conscienciam non debet quicquam dare pro dignitate, : In quorum manibus iniquitates sunt dextera eorum repleta est muneribus "
+  },
+  {
+    "uid": -2455389343946738268,
+    "cluster": "-2455389343946738268_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 71,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_8:10",
+    "series": "ref_psalms",
+    "text": "Domine Dominus noster quam admirabile est nomen tuum in universa terra."
+  },
+  {
+    "uid": 679409719519588021,
+    "cluster": "-2455389343946738268_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 164,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -2455389343946738268,
+        "begin": 0,
+        "end": 71
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_8:1_longchamp-dist-p-Qo00OSv0",
+    "series": "distinctiones",
+    "text": "Quandoque ponitur pro fama, ut hic: Iste est boni nominis, id est bone fame. Et in Psalmo: Domine, Dominus noster, quam admirabile est nomen tuum in uniuersa terra."
+  },
+  {
+    "uid": -841015776299288159,
+    "cluster": "-841015776299288159_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 74,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_96:10",
+    "series": "ref_psalms",
+    "text": "Qui diligitis Dominum odite malum custodit Dominus animas sanctorum suorum"
+  },
+  {
+    "uid": -5798349457083449572,
+    "cluster": "-841015776299288159_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 147,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -841015776299288159,
+        "begin": 0,
+        "end": 74
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_96:10_id4228",
+    "series": "distinctiones",
+    "text": "Primum, detestatio uitiorum. Qui enim diligit unum, fugit oppositum. : Qui diligitis Dominum, odite malum: custodit Dominus animas sanctorum suorum"
+  },
+  {
+    "uid": 3476049942768933771,
+    "cluster": "3476049942768933771_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 73,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_36:11",
+    "series": "ref_psalms",
+    "text": "Mansueti autem hereditabunt terram et delectabuntur in multitudine pacis."
+  },
+  {
+    "uid": 8879485848359162681,
+    "cluster": "3476049942768933771_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 250,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 3476049942768933771,
+        "begin": 0,
+        "end": 73
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_36:11_id4071",
+    "series": "distinctiones",
+    "text": "Tertio per patientiam: Istud est, ut qui particeps est in tribulatione et regno et patientia in Christo Iesu, paciens sit socius Christi in tribulatione, ideo erit in regno. : Mansueti autem hereditabunt terram et delectabuntur in multitudine pacis ."
+  },
+  {
+    "uid": -7535619792090745747,
+    "cluster": "-7535619792090745747_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 69,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_31:11",
+    "series": "ref_psalms",
+    "text": "Letamini in Domino et exultate iusti et gloriamini omnes recti corde."
+  },
+  {
+    "uid": 7389959538198384936,
+    "cluster": "-7535619792090745747_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 283,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -7535619792090745747,
+        "begin": 0,
+        "end": 69
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_31:11_id6551",
+    "series": "distinctiones",
+    "text": "Quarto per rectitudinem intentionis quo ad prudentiam que dirigit, si enim gloria hominis ex honore patris sui, ut habetur Eccli. 3{:7?} : Qui intendit honorem patri sui eterni acquirit igitur gloriam eternam. : Letamini in Domino et exultate iusti, et gloriamini omnes recti corde ."
+  },
+  {
+    "uid": -6525603609140830215,
+    "cluster": "-6525603609140830215_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 100,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_61:11",
+    "series": "ref_psalms",
+    "text": "Nolite sperare in iniquitate et rapinas nolite concupiscere divitie si affluant nolite cor apponere."
+  },
+  {
+    "uid": -3296647101762232345,
+    "cluster": "-6525603609140830215_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 350,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -6525603609140830215,
+        "begin": 0,
+        "end": 100
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_61:11_higden-dist-p-C4AP1820",
+    "series": "distinctiones",
+    "text": "Saturitas, autem, diuitis non sunt. Enim dicitur Aristoteles, reprehendens cupiditatem Alexandrini, dixit, Aut Deus es aut homo. Si Deus, pocius debes aliis quam auferre. Si homo es, cogita te mortalem et omnia terrena amissurum. Ideo, dixit : Nolite sperare in iniquitate, et rapinas nolite concupiscere; diuitie si affluant, nolite cor [apponere] ."
+  },
+  {
+    "uid": -381030574518214208,
+    "cluster": "-381030574518214208_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 58,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_118:120",
+    "series": "ref_psalms",
+    "text": "Confige timore tuo carnes meas a iudiciis enim tuis timui."
+  },
+  {
+    "uid": 365598675993550992,
+    "cluster": "-381030574518214208_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 240,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -381030574518214208,
+        "begin": 0,
+        "end": 58
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_118:120_id4210",
+    "series": "distinctiones",
+    "text": "Sicut castor abicit genitalia que sunt sibi naturalia, ne comprehendatur a uenatore, quanto plus debet homo abicere peccata, que sunt nature lesiua, timore iudicis condemnantis. : Confige timore tuo carnes meas; a iudiciis enim tuis timui ."
+  },
+  {
+    "uid": -2984195173124154289,
+    "cluster": "-2984195173124154289_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 66,
+    "boiler": false,
+    "src": [],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_72:12",
+    "series": "ref_psalms",
+    "text": "Ecce ipsi peccatores et abundantes in seculo obtinuerunt divitias."
+  },
+  {
+    "uid": 2760689838047499178,
+    "cluster": "-2984195173124154289_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 280,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -2984195173124154289,
+        "begin": 0,
+        "end": 66
+      }
+    ],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_48:11_higden-dist-p-mm67cN54",
+    "series": "distinctiones",
+    "text": "Item, diuiciarum, quedam sunt temporales, quedam spirituales, quedam celestes. Primo sunt fortune, secundo gracie, tercio glorie. Relinquent alienis diuitias suas . Exemplum de cane sequente duos uiros in uia. Ecce ipsi peccatores, [et] abundantes in seculo obtinuerunt diuitias ."
+  },
+  {
+    "uid": -8097128477986049728,
+    "cluster": "-2984195173124154289_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 280,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -2984195173124154289,
+        "begin": 0,
+        "end": 66
+      }
+    ],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_72:12_higden-dist-p-mm67cN54",
+    "series": "distinctiones",
+    "text": "Item, diuiciarum, quedam sunt temporales, quedam spirituales, quedam celestes. Primo sunt fortune, secundo gracie, tercio glorie. Relinquent alienis diuitias suas . Exemplum de cane sequente duos uiros in uia. Ecce ipsi peccatores, [et] abundantes in seculo obtinuerunt diuitias ."
+  },
+  {
+    "uid": -7091549521535151169,
+    "cluster": "-7091549521535151169_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 105,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_48:13",
+    "series": "ref_psalms",
+    "text": "Homo cum in honore esset non intellexit comparatus est iumentis insipientibus et similis factus est illis"
+  },
+  {
+    "uid": 4856222226050001817,
+    "cluster": "-7091549521535151169_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 238,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -7091549521535151169,
+        "begin": 0,
+        "end": 105
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_48:13_higden-dist-p-2fRO0t7l",
+    "series": "distinctiones",
+    "text": "Item, in signum huius Nabugodonosor mutatus est in bestiam propter sua peccata, Dan. 4[:30]. : Homo, cum in honore esset, non intellexit. Comparatus est <unum> [iumentis insipientibus] . Unde notandum est hic quod ita est de Deo et filiis"
+  },
+  {
+    "uid": 8488318899656423805,
+    "cluster": "8488318899656423805_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 67,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_76:12",
+    "series": "ref_psalms",
+    "text": "Memor fui operum Domini quia memor ero ab initio mirabilium tuorum."
+  },
+  {
+    "uid": 3258456372885108092,
+    "cluster": "8488318899656423805_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 101,
+    "end": 470,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 8488318899656423805,
+        "begin": 0,
+        "end": 67
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_76:12_higden-dist-p-873m7620",
+    "series": "distinctiones",
+    "text": "fui Dei, et delectatus sum . Horum beneficorum primum consistit in causa communione hominis, cui dedit Deus totum simile, quod reliquis creaturis per preces habet. Enim homo secundum Gregorium in Homilia , esse cum lapidibus, uiuere [cum] arboribus, sentire cum animalibus, intelligere cum angelis, : Memor fui operum Domini, quia memor ero ab initio mirabilium tuorum "
+  },
+  {
+    "uid": -7091549521535151169,
+    "cluster": "-7091549521535151169_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 78,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_48:13",
+    "series": "ref_psalms",
+    "text": "Homo cum in honore esset non intellexit comparatus est iumentis insipientibus "
+  },
+  {
+    "uid": 6894296089135772390,
+    "cluster": "-7091549521535151169_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 300,
+    "end": 683,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -7091549521535151169,
+        "begin": 0,
+        "end": 78
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_72:18_higden-dist-p-Rlcroa7G",
+    "series": "distinctiones",
+    "text": "mundo que de mundo habuerunt. Sicut figuratum est de Antiocho, 2 Mach. 9[:8] qui post nimis superbia uidebatur fluctibus maris imperare consumptus uermibus et fetore expirauit. Et Dan. 4[:22] Nabugodonosor prenimia superbia sui ipsius obitus cum feris et bestiis deputatus est. Ideo bene dicitur in : Homo, cum in honore esset, non intellexit. Comparatus est iumentis [insipientibus]"
+  },
+  {
+    "uid": 5913711997577374241,
+    "cluster": "5913711997577374241_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 72,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_17:13",
+    "series": "ref_psalms",
+    "text": "Pre fulgore in conspectu eius nubes transierunt grando et carbones ignis"
+  },
+  {
+    "uid": -2139204551458781725,
+    "cluster": "5913711997577374241_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 153,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 5913711997577374241,
+        "begin": 0,
+        "end": 72
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_17:13_gregorianum-p-y2C0t51x",
+    "series": "distinctiones",
+    "text": "Grandinis nomine sanctorum increpatio designatur, sicut per Psalmistam dicitur: Pre fulgore in conspectu eius nubes transierunt, grando et carbones ignis"
+  },
+  {
+    "uid": 6366696044300421429,
+    "cluster": "6366696044300421429_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 85,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_68:13",
+    "series": "ref_psalms",
+    "text": "Adversum me loquebantur qui sedebant in porta et in me psallebant qui bibebant vinum."
+  },
+  {
+    "uid": 846591713117335380,
+    "cluster": "6366696044300421429_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 222,
+    "end": 309,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 6366696044300421429,
+        "begin": 0,
+        "end": 85
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_68:13_higden-dist-p-4Mh5Mv74",
+    "series": "distinctiones",
+    "text": " Aduersum me loquebantur qui sedebant in porta, et in me psallebant qui bibebant uinum "
+  },
+  {
+    "uid": 5913711997577374241,
+    "cluster": "5913711997577374241_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 72,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_17:13",
+    "series": "ref_psalms",
+    "text": "Pre fulgore in conspectu eius nubes transierunt grando et carbones ignis"
+  },
+  {
+    "uid": -3145934390397368909,
+    "cluster": "5913711997577374241_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 169,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 5913711997577374241,
+        "begin": 0,
+        "end": 72
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_17:47_gregorianum-p-a4M4683N",
+    "series": "distinctiones",
+    "text": "Carbonum quoque nomine generaliter quilibet sancti intelliguntur, sicut per Psalmistam dicitur: Pre fulgore in conspectu eius nubes transierunt, grando et carbones ignis"
+  },
+  {
+    "uid": 3181342153027454444,
+    "cluster": "3181342153027454444_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 93,
+    "boiler": false,
+    "src": [],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_47:14",
+    "series": "ref_psalms",
+    "text": "Ponite corda vestra in virtute eius et distribuite domos eius ut enarretis in progenie altera"
+  },
+  {
+    "uid": -2375286726719086256,
+    "cluster": "3181342153027454444_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 37,
+    "end": 143,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 3181342153027454444,
+        "begin": 0,
+        "end": 93
+      }
+    ],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_148:1_id6819",
+    "series": "distinctiones",
+    "text": " Ponite corda in uirtute eius , glossa : in caritate distribuite domos eius ut enarretis in progenie alter"
+  },
+  {
+    "uid": 894318485297087536,
+    "cluster": "3181342153027454444_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 37,
+    "end": 143,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 3181342153027454444,
+        "begin": 0,
+        "end": 93
+      }
+    ],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_47:14_id6819",
+    "series": "distinctiones",
+    "text": " Ponite corda in uirtute eius , glossa : in caritate distribuite domos eius ut enarretis in progenie alter"
+  },
+  {
+    "uid": -1748979172097032744,
+    "cluster": "-1748979172097032744_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 81,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_118:133",
+    "series": "ref_psalms",
+    "text": "Gressus meos dirige secundum eloquium tuum et non dominetur mei omnis iniustitia."
+  },
+  {
+    "uid": 206074771956820778,
+    "cluster": "-1748979172097032744_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 222,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -1748979172097032744,
+        "begin": 0,
+        "end": 81
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_118:130_id5216",
+    "series": "distinctiones",
+    "text": "Tertio illuminans intellectum, sicut lumen oculorum super collyrium. : Declaratio sermonum tuorum illuminat, et intellectum dat paruulis. : Gressus meos dirige secundum eloquium tuum, et non dominetur mei omnis iniustitia."
+  },
+  {
+    "uid": 100975932296533655,
+    "cluster": "100975932296533655_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 68,
+    "boiler": false,
+    "src": [],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_118:136",
+    "series": "ref_psalms",
+    "text": "Exitus aquarum deduxerunt oculi mei quia non custodierunt legem tuam"
+  },
+  {
+    "uid": -8634702718669451398,
+    "cluster": "100975932296533655_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 107,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 100975932296533655,
+        "begin": 0,
+        "end": 68
+      }
+    ],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_118:136_id8237",
+    "series": "distinctiones",
+    "text": "ret uerbum legis . Ideo Ps. {118}:136: Exitus aquarum deduxerunt oculi mei quia non custodierunt legem tuam"
+  },
+  {
+    "uid": -2189912559703866610,
+    "cluster": "100975932296533655_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 107,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 100975932296533655,
+        "begin": 0,
+        "end": 68
+      }
+    ],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_54:20_id8237",
+    "series": "distinctiones",
+    "text": "ret uerbum legis . Ideo Ps. {118}:136: Exitus aquarum deduxerunt oculi mei quia non custodierunt legem tuam"
+  },
+  {
+    "uid": 100975932296533655,
+    "cluster": "100975932296533655_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 68,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_118:136",
+    "series": "ref_psalms",
+    "text": "Exitus aquarum deduxerunt oculi mei quia non custodierunt legem tuam"
+  },
+  {
+    "uid": 811452373969084805,
+    "cluster": "100975932296533655_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 120,
+    "end": 489,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 100975932296533655,
+        "begin": 0,
+        "end": 68
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_103:10_higden-dist-p-l2m65f12",
+    "series": "distinctiones",
+    "text": "et hee designant temporalem fortunam. De primis dicitur Ezech. 36[:25]: Effundam super uos aquam mundam. Iste lacrime habende sunt in contricione propriis eciam pro amissione gracie, quod si homo plorat pro amissione membri uel rei temporalis, multo magis plorare debet pro amissione anime et glorie. Exitus aquarum deduxerunt oculi mei, quia non custodierunt legem tua"
+  },
+  {
+    "uid": -1553057198382974355,
+    "cluster": "-1553057198382974355_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 67,
+    "boiler": false,
+    "src": [],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_102:13",
+    "series": "ref_psalms",
+    "text": "Quomodo miseretur pater filiorum misertus est Dominus timentibus se"
+  },
+  {
+    "uid": -3003045769112743918,
+    "cluster": "-1553057198382974355_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 224,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -1553057198382974355,
+        "begin": 0,
+        "end": 67
+      }
+    ],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_102:13_higden-dist-p-7673554o",
+    "series": "distinctiones",
+    "text": "Tercio in iustificacione et hoc ligat ad dileccionem eger diligit medicum sanantem saltem unum membrum. Ergo plus diligendus foret Deus qui sanat totum, : Quomodo miseretur pater filiorum, misertus est Dominus [timentibus se"
+  },
+  {
+    "uid": 8560438778238892343,
+    "cluster": "-1553057198382974355_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 224,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -1553057198382974355,
+        "begin": 0,
+        "end": 67
+      }
+    ],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_13:2_higden-dist-p-7673554o",
+    "series": "distinctiones",
+    "text": "Tercio in iustificacione et hoc ligat ad dileccionem eger diligit medicum sanantem saltem unum membrum. Ergo plus diligendus foret Deus qui sanat totum, : Quomodo miseretur pater filiorum, misertus est Dominus [timentibus se"
+  },
+  {
+    "uid": -1068019669124938615,
+    "cluster": "-1068019669124938615_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 82,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_71:14",
+    "series": "ref_psalms",
+    "text": "Ex usuris et iniquitate redimet animas eorum et honorabile nomen eorum coram illo."
+  },
+  {
+    "uid": -8319099571422417744,
+    "cluster": "-1068019669124938615_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 486,
+    "end": 870,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -1068019669124938615,
+        "begin": 0,
+        "end": 82
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_71:14_higden-dist-p-7Gi055K3",
+    "series": "distinctiones",
+    "text": "mis parentibus nostris concessit Deus diabolo super homines pictores quia inepti erant ad edificacionem ciuitantis celestis inter quos subito succreuit unus in similitudnem carnis peccati ad quem diabolus manum extendens occidit eum. Et ideo ius perdidit in omnes Christo credentes. Unde dicitur in : Ex usuris et iniquitate redimet animas eorum, et honorabile nomen eorum coram illo "
+  },
+  {
+    "uid": 5469399209008929078,
+    "cluster": "5469399209008929078_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 60,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_91:13",
+    "series": "ref_psalms",
+    "text": "Iustus ut palma florebit sicut cedrus Libani multiplicabitur"
+  },
+  {
+    "uid": 2973711627718336621,
+    "cluster": "5469399209008929078_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 144,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 5469399209008929078,
+        "begin": 0,
+        "end": 60
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_91:13_gregorianum-p-S35bh435",
+    "series": "distinctiones",
+    "text": "Cedri nomine celsitudo glorie celestis exprimitur, sicut Propheta testatur dicens: Iustus ut palma florebit, sicut cedrus Libani multiplicabitur"
+  },
+  {
+    "uid": -2647558153979071670,
+    "cluster": "-2647558153979071670_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 65,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_131:14",
+    "series": "ref_psalms",
+    "text": "Hec requies mea in seculum seculi hic habitabo quoniam elegi eam."
+  },
+  {
+    "uid": -2201794141531318063,
+    "cluster": "-2647558153979071670_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 111,
+    "end": 179,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -2647558153979071670,
+        "begin": 0,
+        "end": 65
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_131:14_id6934",
+    "series": "distinctiones",
+    "text": " Hic requies mea in seculum seculi, hic habitabo, quoniam elegi eam "
+  },
+  {
+    "uid": 4787783655764808521,
+    "cluster": "4787783655764808521_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 59,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_102:15",
+    "series": "ref_psalms",
+    "text": "homo sicut fenum dies eius tamquam flos agri sic efflorebit"
+  },
+  {
+    "uid": 1737767026717902103,
+    "cluster": "4787783655764808521_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 318,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 4787783655764808521,
+        "begin": 0,
+        "end": 59
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_102:15_id6130",
+    "series": "distinctiones",
+    "text": "Secundo quia ad malum inclinat, sicut de bilis cauet sibi in lubrico ne labatur castor proicit genitalia ne capiatur. Dan. 4:1 : Ego Nabugodonosor quietus eram in domo meo, et florens in pallatio meo . Et sequitur, quomodo insuperbiuit et infatuatus est. : homo, sicut fenum dies eius, tamquam flos agri sic efflorebit"
+  },
+  {
+    "uid": 8362786093364809004,
+    "cluster": "8362786093364809004_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 22,
+    "end": 95,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_90:15",
+    "series": "ref_psalms",
+    "text": " exaudiam eum cum ipso sum in tribulatione eripiam eum et glorificabo eum"
+  },
+  {
+    "uid": 6886779363340996298,
+    "cluster": "8362786093364809004_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 373,
+    "end": 457,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 8362786093364809004,
+        "begin": 22,
+        "end": 95
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_90:15_higden-dist-p-LhrLIihp",
+    "series": "distinctiones",
+    "text": " et adiutorium, : Cum ipso sum in tribulatione: eripiam [eum, et] glorificabo [eum] "
+  },
+  {
+    "uid": -9137530347215645267,
+    "cluster": "-9137530347215645267_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 96,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_68:16",
+    "series": "ref_psalms",
+    "text": "Non me demergat tempestas aque neque absorbeat me profundum neque urgeat super me puteus os suum"
+  },
+  {
+    "uid": 5595168894734541757,
+    "cluster": "-9137530347215645267_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 192,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -9137530347215645267,
+        "begin": 0,
+        "end": 96
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_68:3_gregorianum-p-046e4PPA",
+    "series": "distinctiones",
+    "text": "Putei nomine peccati profunditas designatur. Unde Dauid sub specie peccantium exorat, dicens: Non me demergat tempestas aque neque absorbebat me profundum, neque urgeat super me puteus os suum"
+  },
+  {
+    "uid": -2517305550410621347,
+    "cluster": "-2517305550410621347_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 64,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_113:16",
+    "series": "ref_psalms",
+    "text": "Similes illis fiant qui faciunt ea et omnes qui confidunt in eis"
+  },
+  {
+    "uid": -3076141087714553968,
+    "cluster": "-2517305550410621347_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 251,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -2517305550410621347,
+        "begin": 0,
+        "end": 64
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_113:8_gregorianum-p-5055uVu4",
+    "series": "distinctiones",
+    "text": "Aquarum nomine dudum mollia corda Iudeorum designantur, sicut per Iob scriptum est: In similitudinem lapidis aque durantur Iob XXXVIII, 30 . In lapide enim gentilium duritia designatur. Similes illis fiant qui faciunt ea, et omnes qui confidunt in eis"
+  },
+  {
+    "uid": 7655150865081807554,
+    "cluster": "7655150865081807554_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 60,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_39:18",
+    "series": "ref_psalms",
+    "text": "Ego autem mendicus sum et pauper Dominus sollicitus est mei."
+  },
+  {
+    "uid": 4689306301995436730,
+    "cluster": "7655150865081807554_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 140,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 7655150865081807554,
+        "begin": 0,
+        "end": 60
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_39:18_higden-dist-p-402pjxdu",
+    "series": "distinctiones",
+    "text": "Item, Deus plus solicitatur de statu pauperum quam diuitum, secundum illud, : Ego autem mendicus sum et pauper; Dominus sollicitus est mei ."
+  },
+  {
+    "uid": -6434838344361892723,
+    "cluster": "-6434838344361892723_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 84,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_79:18",
+    "series": "ref_psalms",
+    "text": "Fiat manus tua super virum dextere tue et super filium hominis quem confirmasti tibi"
+  },
+  {
+    "uid": -317527401966080627,
+    "cluster": "-6434838344361892723_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 446,
+    "end": 531,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -6434838344361892723,
+        "begin": 0,
+        "end": 84
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_79:18_gregorianum-p-g702s3ya",
+    "series": "distinctiones",
+    "text": " Fiat manus tua super uirum dextere tue, et super filium hominis quem confirmasti tib"
+  },
+  {
+    "uid": -5249711315848486141,
+    "cluster": "-5249711315848486141_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 64,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_134:18",
+    "series": "ref_psalms",
+    "text": "Similes illis fiant qui faciunt ea et omnes qui confidunt in eis"
+  },
+  {
+    "uid": -3076141087714553968,
+    "cluster": "-5249711315848486141_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 251,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -5249711315848486141,
+        "begin": 0,
+        "end": 64
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_113:8_gregorianum-p-5055uVu4",
+    "series": "distinctiones",
+    "text": "Aquarum nomine dudum mollia corda Iudeorum designantur, sicut per Iob scriptum est: In similitudinem lapidis aque durantur Iob XXXVIII, 30 . In lapide enim gentilium duritia designatur. Similes illis fiant qui faciunt ea, et omnes qui confidunt in eis"
+  },
+  {
+    "uid": 7886042774438385436,
+    "cluster": "7886042774438385436_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 58,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_63:2",
+    "series": "ref_psalms",
+    "text": "Exaudi Deus orationem meam cum deprecor a timore inimici e"
+  },
+  {
+    "uid": 1874290037970043519,
+    "cluster": "7886042774438385436_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 153,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 7886042774438385436,
+        "begin": 0,
+        "end": 58
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_63:2_id3458",
+    "series": "distinctiones",
+    "text": "Tertio pugnantes, ut eis conferat constantiam, sicut rogat pugil pro uictoria obtinenda. : Exaudi, Deus, orationem meam cum deprecor a timore inimici etc"
+  },
+  {
+    "uid": 8287253999829681530,
+    "cluster": "8287253999829681530_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 59,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_40:2",
+    "series": "ref_psalms",
+    "text": "Beatus qui intelligit super egenum et pauperem in die mala "
+  },
+  {
+    "uid": -4182837126531254326,
+    "cluster": "8287253999829681530_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 179,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 8287253999829681530,
+        "begin": 0,
+        "end": 59
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_40:2_higden-dist-p-V776v50R",
+    "series": "distinctiones",
+    "text": "Dies futuri sunt preuidendi. Sicut formica preuidet sibi ante dies [hyemales, Nouit Dominus dies ] immaculatorum . Et : Beatus qui intelligit super egenum et pauperem in die mala "
+  },
+  {
+    "uid": -371006375987252367,
+    "cluster": "-371006375987252367_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 71,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_8:2",
+    "series": "ref_psalms",
+    "text": "Domine Dominus noster quam admirabile est nomen tuum in universa terra."
+  },
+  {
+    "uid": 679409719519588021,
+    "cluster": "-371006375987252367_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 164,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -371006375987252367,
+        "begin": 0,
+        "end": 71
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_8:1_longchamp-dist-p-Qo00OSv0",
+    "series": "distinctiones",
+    "text": "Quandoque ponitur pro fama, ut hic: Iste est boni nominis, id est bone fame. Et in Psalmo: Domine, Dominus noster, quam admirabile est nomen tuum in uniuersa terra."
+  },
+  {
+    "uid": 8296766617753970546,
+    "cluster": "8296766617753970546_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 56,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_71:2",
+    "series": "ref_psalms",
+    "text": "Deus iudicium tuum regi da et iustitiam tuam filio regis"
+  },
+  {
+    "uid": 2952239396734737698,
+    "cluster": "8296766617753970546_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 289,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 8296766617753970546,
+        "begin": 0,
+        "end": 56
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_18:6_gregorianum-p-idP4s767",
+    "series": "distinctiones",
+    "text": "Hominis nomine Deus Pater accipitur, sicut in Euangelio dicitur: Simile est regnum celorum homini regi, qui fecit nuptias filio suo Matth. XXII, 2 . Quis enim alius est homo iste rex, regis filii pater, nisi ille cui Psalmista ait: Deus iudicium tuum regi da: Et iustitiam tuam filio regis"
+  },
+  {
+    "uid": 8132423088010727555,
+    "cluster": "8132423088010727555_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 73,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_30:20",
+    "series": "ref_psalms",
+    "text": "Quam magna multitudo dulcedinis tue Domine quam abscondisti timentibus te"
+  },
+  {
+    "uid": 7443708444646673477,
+    "cluster": "8132423088010727555_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 271,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 8132423088010727555,
+        "begin": 0,
+        "end": 73
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_31:19_id2018",
+    "series": "distinctiones",
+    "text": "Candor enim candidus qua lucidus letificat. Apo. 2 : Uidenti , scilicet temptacionis inpetum dabo super proprium meritum. Manna abscondit , dulcedines cibum quod Anna non fuit expertum, de quo : Quam magna multitudo dulcedinis tue , Domine, quam abscondisti timentibus te"
+  },
+  {
+    "uid": -7376837585576203703,
+    "cluster": "-7376837585576203703_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 62,
+    "boiler": false,
+    "src": [],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_119:2",
+    "series": "ref_psalms",
+    "text": "Domine libera animam meam a labiis iniquis et a lingua dolosa."
+  },
+  {
+    "uid": 1109920449176486646,
+    "cluster": "-7376837585576203703_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 117,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -7376837585576203703,
+        "begin": 0,
+        "end": 62
+      }
+    ],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_119:2_id8265",
+    "series": "distinctiones",
+    "text": "Tertia auarorum, hec est lingua dolosa. Ps. {119}:2: Domine, libera animam meam a labiis iniquis et a lingua dolosa ."
+  },
+  {
+    "uid": 4933706777286120691,
+    "cluster": "-7376837585576203703_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 117,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -7376837585576203703,
+        "begin": 0,
+        "end": 62
+      }
+    ],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_33:14_id8265",
+    "series": "distinctiones",
+    "text": "Tertia auarorum, hec est lingua dolosa. Ps. {119}:2: Domine, libera animam meam a labiis iniquis et a lingua dolosa ."
+  },
+  {
+    "uid": 8132423088010727555,
+    "cluster": "8132423088010727555_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 74,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_30:20",
+    "series": "ref_psalms",
+    "text": "Quam magna multitudo dulcedinis tue Domine quam abscondisti timentibus te."
+  },
+  {
+    "uid": 8488357199695921886,
+    "cluster": "8132423088010727555_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 341,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 8132423088010727555,
+        "begin": 0,
+        "end": 74
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_30:20_higden-dist-p-NwFlNM3x",
+    "series": "distinctiones",
+    "text": "Tercio, abscondit amorem suum ab amicis suis adhuc illum non ostendendo. Sicut pater filio nondum ostendit omnem affeccionum suam, ne forte audacior et peior ex hoc fieret, Iob 13 [:24]: Cur faciem tuam abscondis. Set in retribucione hereditatis ista ostendentur, : Quam magna multitudo dulcedinis tue, Domine quam abscondisti timentibus te."
+  },
+  {
+    "uid": 1954299326689781699,
+    "cluster": "1954299326689781699_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 57,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_138:21",
+    "series": "ref_psalms",
+    "text": "Nonne qui oderunt te Domine oderam et super inimicos tuos"
+  },
+  {
+    "uid": 599162347538491628,
+    "cluster": "1954299326689781699_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 180,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 1954299326689781699,
+        "begin": 0,
+        "end": 57
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_138:21_id7360",
+    "series": "distinctiones",
+    "text": "Primo propter debitum ab hominibus odium sicut latro non aduersatur diuiti qui est in societate familie sue. Ps.{138}:21: Nonne qui oderunt te domine, oderam et super inimicos tuos"
+  },
+  {
+    "uid": -4596386171429591851,
+    "cluster": "-4596386171429591851_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 105,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_48:21",
+    "series": "ref_psalms",
+    "text": "Homo cum in honore esset non intellexit comparatus est iumentis insipientibus et similis factus est illis"
+  },
+  {
+    "uid": 4856222226050001817,
+    "cluster": "-4596386171429591851_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 238,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -4596386171429591851,
+        "begin": 0,
+        "end": 105
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_48:13_higden-dist-p-2fRO0t7l",
+    "series": "distinctiones",
+    "text": "Item, in signum huius Nabugodonosor mutatus est in bestiam propter sua peccata, Dan. 4[:30]. : Homo, cum in honore esset, non intellexit. Comparatus est <unum> [iumentis insipientibus] . Unde notandum est hic quod ita est de Deo et filiis"
+  },
+  {
+    "uid": -4596386171429591851,
+    "cluster": "-4596386171429591851_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 78,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_48:21",
+    "series": "ref_psalms",
+    "text": "Homo cum in honore esset non intellexit comparatus est iumentis insipientibus "
+  },
+  {
+    "uid": 6894296089135772390,
+    "cluster": "-4596386171429591851_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 300,
+    "end": 683,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -4596386171429591851,
+        "begin": 0,
+        "end": 78
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_72:18_higden-dist-p-Rlcroa7G",
+    "series": "distinctiones",
+    "text": "mundo que de mundo habuerunt. Sicut figuratum est de Antiocho, 2 Mach. 9[:8] qui post nimis superbia uidebatur fluctibus maris imperare consumptus uermibus et fetore expirauit. Et Dan. 4[:22] Nabugodonosor prenimia superbia sui ipsius obitus cum feris et bestiis deputatus est. Ideo bene dicitur in : Homo, cum in honore esset, non intellexit. Comparatus est iumentis [insipientibus]"
+  },
+  {
+    "uid": 1447192536375721473,
+    "cluster": "1447192536375721473_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 2,
+    "end": 64,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_21:22",
+    "series": "ref_psalms",
+    "text": "alva me ex ore leonis et a cornibus unicornium humilitatem mea"
+  },
+  {
+    "uid": 3526787648014121488,
+    "cluster": "1447192536375721473_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 481,
+    "end": 547,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 1447192536375721473,
+        "begin": 2,
+        "end": 64
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_21:22_gregorianum-p-83V1ST87",
+    "series": "distinctiones",
+    "text": " Libera me de ore leonis, et a cornibus unicornium humilitatem mea"
+  },
+  {
+    "uid": 3887871862002200451,
+    "cluster": "3887871862002200451_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 62,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_103:21",
+    "series": "ref_psalms",
+    "text": "Catuli leonum rugientes ut rapiant et querant a Deo escam sibi"
+  },
+  {
+    "uid": 6631695074192558125,
+    "cluster": "3887871862002200451_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 231,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 3887871862002200451,
+        "begin": 0,
+        "end": 62
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_103:20_gregorianum-p-74J62I66",
+    "series": "distinctiones",
+    "text": "Leonum nomine eminentioris potestatis demones designantur, sicut in Psalmo scriptum est: Posuisti tenebras et facta est nox; in ipsa pertransierunt omnes bestie silue, catuli leonum rugientes, ut rapiant et querant a Deo escam sibi"
+  },
+  {
+    "uid": -286682040830118812,
+    "cluster": "-286682040830118812_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 7,
+    "end": 73,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_9:24",
+    "series": "ref_psalms",
+    "text": "m laudatur peccator in desideriis anime sue et iniquus benedicitur"
+  },
+  {
+    "uid": 1307449470746953266,
+    "cluster": "-286682040830118812_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 95,
+    "end": 163,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -286682040830118812,
+        "begin": 7,
+        "end": 73
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_9:24_higden-dist-p-842hP512",
+    "series": "distinctiones",
+    "text": ": Laudatur peccator in desideriis anime sue, et iniquus benedicitur "
+  },
+  {
+    "uid": -9123238116059443116,
+    "cluster": "-9123238116059443116_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 77,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_106:27",
+    "series": "ref_psalms",
+    "text": "Turbati sunt et moti sunt sicut ebrius et omnis sapientia eorum devorata est."
+  },
+  {
+    "uid": -2964806044606975452,
+    "cluster": "-9123238116059443116_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 191,
+    "end": 574,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -9123238116059443116,
+        "begin": 0,
+        "end": 77
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_106:27_higden-dist-p-G5aTgR0f",
+    "series": "distinctiones",
+    "text": "aturalibus. Et fuit hec racio Socratis ut animus exoneratus a libidinibus deprementibus facilius ascendere posset ad noticiam diuinorum, sicut, enim, candela malefacta uix potest accendi, sic in corde carnali uix postest doctrina suscipi, et si forte suscipitur, cito a uento uanitatis exsufflatur, : Turbati sunt, et moti sunt sicut [ebrius], et omnis sapientia eorum deuorata [est]"
+  },
+  {
+    "uid": -4862963791106238527,
+    "cluster": "-4862963791106238527_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 104,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_1:3",
+    "series": "ref_psalms",
+    "text": "Et erit tamquam lignum quod plantatum est secus decursus aquarum quod fructum suum dabit in tempore suo."
+  },
+  {
+    "uid": 2595805663741499891,
+    "cluster": "-4862963791106238527_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 249,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -4862963791106238527,
+        "begin": 0,
+        "end": 104
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_1:3_id6201",
+    "series": "distinctiones",
+    "text": "Acquiritur autem fructus iste primo per uirorem fidei uiuificantis. Arbor enim nisi uiuat et uirescat non fructificat. : Et erit tamquam lignum quod plantatum est secus decursus aquarum , id est scripturarum, quod fructum suum dabit in tempore suo ."
+  },
+  {
+    "uid": -4862963791106238527,
+    "cluster": "-4862963791106238527_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 168,
+    "boiler": false,
+    "src": [],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_1:3",
+    "series": "ref_psalms",
+    "text": "Et erit tamquam lignum quod plantatum est secus decursus aquarum quod fructum suum dabit in tempore suo. Et folium eius non defluet et omnia quecumque faciet prosperabu"
+  },
+  {
+    "uid": 6332262327038418851,
+    "cluster": "-4862963791106238527_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 187,
+    "end": 395,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -4862963791106238527,
+        "begin": 2,
+        "end": 168
+      }
+    ],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_1:3_higden-dist-p-50W3Yk6B",
+    "series": "distinctiones",
+    "text": ": Erit tamquam lignum quod plantatum est secus decursus aquarum, quod fructum dabit in tempore suo . Ier. 17[:7-8]: Benedictus uir qui confidit in Domino, et erit tanquam lignum quod transplantatur super aqua"
+  },
+  {
+    "uid": -3814613463441140040,
+    "cluster": "-4862963791106238527_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 235,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -4862963791106238527,
+        "begin": 0,
+        "end": 105
+      }
+    ],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_1:3_higden-dist-p-50wupX46",
+    "series": "distinctiones",
+    "text": "Adquiritur secundus fructus iste per uirorem fidei uiuificantis. Sic arbor nisi uiuat non fructificat, : Et erit tamquam lignum quod plantatum est secus decursus aquarum , id est, scripturarum, quod fructum suum dabit [in tempore suo] "
+  },
+  {
+    "uid": -940456525025531864,
+    "cluster": "-940456525025531864_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 67,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_105:3",
+    "series": "ref_psalms",
+    "text": "Beati qui custodiunt iudicium et faciunt iustitiam in omni tempore."
+  },
+  {
+    "uid": 1088698550069962578,
+    "cluster": "-940456525025531864_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 172,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -940456525025531864,
+        "begin": 0,
+        "end": 67
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_105:3_id6023",
+    "series": "distinctiones",
+    "text": "Secundo spoliato iustitiam, suum restituendo . Aliter non dimittitur peccatum nisi restituatur ablatum. Beati qui custodiunt iudicium et faciunt iustitiam in omni tempore ."
+  },
+  {
+    "uid": -386895677046734082,
+    "cluster": "-386895677046734082_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 56,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_146:3",
+    "series": "ref_psalms",
+    "text": "Qui sanat contritos corde et alligat contritiones eorum."
+  },
+  {
+    "uid": 8069747371745652973,
+    "cluster": "-386895677046734082_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 180,
+    "end": 540,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -386895677046734082,
+        "begin": 0,
+        "end": 56
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_146:3_higden-dist-p-r1m4557f",
+    "series": "distinctiones",
+    "text": ", Iudith 6[:9]. Et Matt. 22[:13]: Ligatis manibus et pedibus, mittite eum in tenebras (exteriores) . Secunda ligatura fit causa lucri, sic ligauit Giezi duo talenta in duobus saccis , 4 Reg. 5[:23]. Tercia ligatura fit causa remedii, sic Samaritanus ligauit uulnera sauciati, Luc. 10[:33-34]. Et in : Qui sanat contritos corde, et alligat contritiones (eorum) "
+  },
+  {
+    "uid": -7739876285114306712,
+    "cluster": "-7739876285114306712_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 61,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_77:38",
+    "series": "ref_psalms",
+    "text": "Ipse autem est misericors et propitius fiet peccatis eorum et"
+  },
+  {
+    "uid": 2083699400798361169,
+    "cluster": "-7739876285114306712_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 898,
+    "end": 1260,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -7739876285114306712,
+        "begin": 0,
+        "end": 61
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_77:39_gregorianum-p-2m84q5m7",
+    "series": "distinctiones",
+    "text": "ns supplicat; cum dicit: Memento, queso, quod sicut lutum feceris me, et in puluerem reduces me Iob. X, 9 . Angelorum quippe spiritus idcirco irremissibiliter peccauerunt, quia tanto robustius stare poterant quanto eos carnis admistio non tenebat. Homo uero post culpam ueniam meruit, quia per corpus Ipse autem est misericors et propitius fiet peccatis eorum, e"
+  },
+  {
+    "uid": -7132945534884234099,
+    "cluster": "-7132945534884234099_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 2,
+    "end": 73,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_67:4",
+    "series": "ref_psalms",
+    "text": "t iusti epulentur et exultent in conspectu Dei et delectentur in letiti"
+  },
+  {
+    "uid": -3568250636811318145,
+    "cluster": "-7132945534884234099_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 332,
+    "end": 404,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -7132945534884234099,
+        "begin": 2,
+        "end": 73
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_67:4_id7980",
+    "series": "distinctiones",
+    "text": ": Iusti epulentur et exultent in conspectu Dei, et delectentur in letiti"
+  },
+  {
+    "uid": 9201557485717722077,
+    "cluster": "9201557485717722077_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 85,
+    "boiler": false,
+    "src": [],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_26:4",
+    "series": "ref_psalms",
+    "text": "Unam petii a Domino hanc requiram ut inhabitem in domo Domini omnibus diebus vite mee"
+  },
+  {
+    "uid": 2886124766963023291,
+    "cluster": "9201557485717722077_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 165,
+    "end": 552,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 9201557485717722077,
+        "begin": 0,
+        "end": 85
+      }
+    ],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_26:4_gregorianum-p-00nL37E5",
+    "series": "distinctiones",
+    "text": "s aliud in nobis rationale Qui edificant sibi solitudines Iob III, 14 . bis Solitudines quippe edificare, est a secreto cordis terrenorum desideriorum tumultus expellere: et una intentione eterne patrie in amore intime quietis anhelare. Annon cunctos a se cogitationum tumultus expulerat qui dicebat: Unam petii a Domino, hanc requiram, ut inhabitem in domo Domini omnibus diebus uite me"
+  },
+  {
+    "uid": -7078268585731630071,
+    "cluster": "9201557485717722077_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 165,
+    "end": 552,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 9201557485717722077,
+        "begin": 0,
+        "end": 85
+      }
+    ],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_54:8_gregorianum-p-00nL37E5",
+    "series": "distinctiones",
+    "text": "s aliud in nobis rationale Qui edificant sibi solitudines Iob III, 14 . bis Solitudines quippe edificare, est a secreto cordis terrenorum desideriorum tumultus expellere: et una intentione eterne patrie in amore intime quietis anhelare. Annon cunctos a se cogitationum tumultus expulerat qui dicebat: Unam petii a Domino, hanc requiram, ut inhabitem in domo Domini omnibus diebus uite me"
+  },
+  {
+    "uid": 3745720115745968136,
+    "cluster": "3745720115745968136_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 1,
+    "end": 65,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_106:42",
+    "series": "ref_psalms",
+    "text": "Videbunt recti et letabuntur et omnis iniquitas oppilabit os suu"
+  },
+  {
+    "uid": -5445979297718442564,
+    "cluster": "3745720115745968136_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 114,
+    "end": 181,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 3745720115745968136,
+        "begin": 1,
+        "end": 65
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_106:42_id7867",
+    "series": "distinctiones",
+    "text": " Uidebunt recti et letabuntur , et omnis iniquitas oppilabit os suu"
+  },
+  {
+    "uid": 3502506477506261281,
+    "cluster": "3502506477506261281_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 70,
+    "boiler": false,
+    "src": [],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_77:42",
+    "series": "ref_psalms",
+    "text": "Non sunt recordati manus eius die qua redemit eos de manu tribulantis."
+  },
+  {
+    "uid": -6794008530189928257,
+    "cluster": "3502506477506261281_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 260,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 3502506477506261281,
+        "begin": 0,
+        "end": 70
+      }
+    ],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_103:28_higden-dist-p-1G7C624Q",
+    "series": "distinctiones",
+    "text": "Item, iuuans et alliciens sicut patet in multis egris sanatis. At quia signum ducit in cognicionem significati. Ideo depingitur crucifixo Christi coram hominibus, sed heu quia in dicitur, Non sunt recordati manus eius, die qua redemit eos de manu tribulantis ."
+  },
+  {
+    "uid": 5654777002204939879,
+    "cluster": "3502506477506261281_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 260,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 3502506477506261281,
+        "begin": 0,
+        "end": 70
+      }
+    ],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_88:22_higden-dist-p-1G7C624Q",
+    "series": "distinctiones",
+    "text": "Item, iuuans et alliciens sicut patet in multis egris sanatis. At quia signum ducit in cognicionem significati. Ideo depingitur crucifixo Christi coram hominibus, sed heu quia in dicitur, Non sunt recordati manus eius, die qua redemit eos de manu tribulantis ."
+  },
+  {
+    "uid": -2029081153055339141,
+    "cluster": "-2029081153055339141_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 71,
+    "boiler": false,
+    "src": [],
+    "size": 5,
+    "pboiler": 0.0,
+    "id": "Ps_83:5",
+    "series": "ref_psalms",
+    "text": "Beati qui habitant in domo tua Domine in secula seculorum laudabunt te."
+  },
+  {
+    "uid": 6202216980416253125,
+    "cluster": "-2029081153055339141_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 266,
+    "end": 639,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -2029081153055339141,
+        "begin": 0,
+        "end": 71
+      }
+    ],
+    "size": 5,
+    "pboiler": 0.0,
+    "id": "Ps_121:1_id3701",
+    "series": "distinctiones",
+    "text": "unditas sicut melancolicus ad mellam, egrotus ad sanitatem, iuuenis ad coream currit. Letatus sum in his que dicta sunt mihi: in domum Domini ibimus. Si est letitia in spe, quanto magis in re uera eternitatis. Omnia enim appetunt esse, sed magnificatur conuiuium septem dierum, quanto plus eternum. : Beati qui habitant in domo tua, Domine; in secula seculorum laudabunt te"
+  },
+  {
+    "uid": 4518857889584681545,
+    "cluster": "-2029081153055339141_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 266,
+    "end": 639,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -2029081153055339141,
+        "begin": 0,
+        "end": 71
+      }
+    ],
+    "size": 5,
+    "pboiler": 0.0,
+    "id": "Ps_35:9_id3701",
+    "series": "distinctiones",
+    "text": "unditas sicut melancolicus ad mellam, egrotus ad sanitatem, iuuenis ad coream currit. Letatus sum in his que dicta sunt mihi: in domum Domini ibimus. Si est letitia in spe, quanto magis in re uera eternitatis. Omnia enim appetunt esse, sed magnificatur conuiuium septem dierum, quanto plus eternum. : Beati qui habitant in domo tua, Domine; in secula seculorum laudabunt te"
+  },
+  {
+    "uid": 6989817013372972568,
+    "cluster": "-2029081153055339141_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 266,
+    "end": 639,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -2029081153055339141,
+        "begin": 0,
+        "end": 71
+      }
+    ],
+    "size": 5,
+    "pboiler": 0.0,
+    "id": "Ps_64:5_id3701",
+    "series": "distinctiones",
+    "text": "unditas sicut melancolicus ad mellam, egrotus ad sanitatem, iuuenis ad coream currit. Letatus sum in his que dicta sunt mihi: in domum Domini ibimus. Si est letitia in spe, quanto magis in re uera eternitatis. Omnia enim appetunt esse, sed magnificatur conuiuium septem dierum, quanto plus eternum. : Beati qui habitant in domo tua, Domine; in secula seculorum laudabunt te"
+  },
+  {
+    "uid": 1569891021350641343,
+    "cluster": "-2029081153055339141_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 266,
+    "end": 639,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -2029081153055339141,
+        "begin": 0,
+        "end": 71
+      }
+    ],
+    "size": 5,
+    "pboiler": 0.0,
+    "id": "Ps_83:5_id3701",
+    "series": "distinctiones",
+    "text": "unditas sicut melancolicus ad mellam, egrotus ad sanitatem, iuuenis ad coream currit. Letatus sum in his que dicta sunt mihi: in domum Domini ibimus. Si est letitia in spe, quanto magis in re uera eternitatis. Omnia enim appetunt esse, sed magnificatur conuiuium septem dierum, quanto plus eternum. : Beati qui habitant in domo tua, Domine; in secula seculorum laudabunt te"
+  },
+  {
+    "uid": 6390962880506472446,
+    "cluster": "6390962880506472446_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 54,
+    "end": 116,
+    "boiler": false,
+    "src": [],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_41:5",
+    "series": "ref_psalms",
+    "text": "m transibo in locum tabernaculi admirabilis usque ad domum Dei"
+  },
+  {
+    "uid": -5461782953367479478,
+    "cluster": "6390962880506472446_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 71,
+    "end": 134,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 6390962880506472446,
+        "begin": 54,
+        "end": 116
+      }
+    ],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_42:4_id4927",
+    "series": "distinctiones",
+    "text": ": Transibo in locum tabernaculi admirabilis, usque ad domum Dei"
+  },
+  {
+    "uid": -1907910793024211762,
+    "cluster": "6390962880506472446_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 71,
+    "end": 134,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 6390962880506472446,
+        "begin": 54,
+        "end": 116
+      }
+    ],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_65:12_id4927",
+    "series": "distinctiones",
+    "text": ": Transibo in locum tabernaculi admirabilis, usque ad domum Dei"
+  },
+  {
+    "uid": 2267595750877363580,
+    "cluster": "2267595750877363580_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 77,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_58:5",
+    "series": "ref_psalms",
+    "text": "Neque iniquitas mea neque peccatum meum Domine sine iniquitate cucurri et dir"
+  },
+  {
+    "uid": 2511477928458036362,
+    "cluster": "2267595750877363580_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 238,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 2267595750877363580,
+        "begin": 0,
+        "end": 77
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_58:4_id2959",
+    "series": "distinctiones",
+    "text": "Tertia munditie quo ad cursorem ipsum, sic currit angelus per mundum, sic radius solaris, ita quod non inficitur fetibus locorum. : Irruerunt in me fortes, neque iniquitas mea neque peccatum meum, Domine, sine iniquitate cucurri etc. 1Cor"
+  },
+  {
+    "uid": -7056145894872767353,
+    "cluster": "-7056145894872767353_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 69,
+    "end": 144,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_56:5",
+    "series": "ref_psalms",
+    "text": ". Filii hominum dentes eorum arma et sagitte et lingua eorum gladius acutus"
+  },
+  {
+    "uid": -7995932720128117048,
+    "cluster": "-7056145894872767353_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 31,
+    "end": 107,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -7056145894872767353,
+        "begin": 69,
+        "end": 144
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_56:5_id6458",
+    "series": "distinctiones",
+    "text": ": Filii hominum dentes eorum arma et sagitte et lingua eorum gladius acutus "
+  },
+  {
+    "uid": -5505515327804320665,
+    "cluster": "-5505515327804320665_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 86,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_15:5",
+    "series": "ref_psalms",
+    "text": "Dominus pars hereditatis mee et calicis mei tu es qui restitues hereditatem meam mihi."
+  },
+  {
+    "uid": 5223939580893891119,
+    "cluster": "-5505515327804320665_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 81,
+    "end": 473,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -5505515327804320665,
+        "begin": 0,
+        "end": 86
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_15:5_higden-dist-p-q6vP8Tlu",
+    "series": "distinctiones",
+    "text": "quesiui , sed sequitur, in hereditate Domini morabor . Ac si dicerent alibi, non est requies, Ideo Dominus noluit quod filii Leui haberet porcionem in hereditate terrena, Deut. 18[:20] et Num. 18[:20]: Dixit Dominus filiis Aaron : In terra nichil possidebitis … ego enim ero pars et hereditas tua . : Dominus [pars] hereditatis mee, et calicis mei: tu es qui restitues hæreditatem [meam mihi]"
+  },
+  {
+    "uid": -257612528420373079,
+    "cluster": "-257612528420373079_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 4,
+    "end": 79,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_91:5",
+    "series": "ref_psalms",
+    "text": "a delectasti me Domine in factura tua et in operibus manuum tuarum exultabo"
+  },
+  {
+    "uid": 6097899548557542089,
+    "cluster": "-257612528420373079_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 147,
+    "end": 229,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -257612528420373079,
+        "begin": 4,
+        "end": 79
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_2:11_higden-dist-p-37g3UcI0",
+    "series": "distinctiones",
+    "text": ", Delectasti me, Domine, in factura tua; [et] in operibus manuum tuarum exsultabo "
+  },
+  {
+    "uid": 5622348554849097382,
+    "cluster": "5622348554849097382_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 64,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_40:5",
+    "series": "ref_psalms",
+    "text": "Ego dixi Domine miserere mei sana animam meam quia peccavi tibi."
+  },
+  {
+    "uid": 6820794150685079515,
+    "cluster": "5622348554849097382_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 183,
+    "end": 552,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 5622348554849097382,
+        "begin": 0,
+        "end": 64
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_13:1_higden-dist-p-f1EF1sW0",
+    "series": "distinctiones",
+    "text": "o, autem, nimis de se presumendo, Eccle. 2[:1]: Dixi Uadam, et affluam deliciis, et fruar bonis . Que sunt modo de proximo male iudicando, Sap. 2[:1]. Dixerunt impii, non recte iudicantes. Sic Phariseus dixit de Puplicano, Luc. 15[:1-2]. Penitens, autem, dicit modo in corde suo ueniam in precando, : Ego dixi: Domine, miserere mei; sana animam meam, quia peccaui tibi "
+  },
+  {
+    "uid": -7226592706321445584,
+    "cluster": "-7226592706321445584_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 76,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_49:5",
+    "series": "ref_psalms",
+    "text": "Congregate illi sanctos eius qui ordinant testamentum eius super sacrificia."
+  },
+  {
+    "uid": 2343863308145340539,
+    "cluster": "-7226592706321445584_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 202,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -7226592706321445584,
+        "begin": 0,
+        "end": 76
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_49:5_higden-dist-p-2aQ3MV4A",
+    "series": "distinctiones",
+    "text": "Quarto, ordo ueritatis peruertitur per carnalem affectionem quando uanum preponitur uero, contingens necessario, caro Deo, : Congregate illi sanctos eius qui ordinant testamentum eius super sacrificia ."
+  },
+  {
+    "uid": -818701288143855224,
+    "cluster": "-818701288143855224_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 89,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_57:5",
+    "series": "ref_psalms",
+    "text": "Furor illis secundum similitudinem serpentis sicut aspidis surde et obturantis aures suas"
+  },
+  {
+    "uid": -4571985134554916979,
+    "cluster": "-818701288143855224_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 185,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -818701288143855224,
+        "begin": 0,
+        "end": 89
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_57:5_gregorianum-p-241JV517",
+    "series": "distinctiones",
+    "text": "Aspidis nomine, significaturis qui audire uerbum Dei dedignatur, sicut per Psalmistam dicitur: Furor illis secundum similitudinem serpentis. Sicut aspidis surde et obturantis aures suas"
+  },
+  {
+    "uid": -645923198972920961,
+    "cluster": "-645923198972920961_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 64,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_118:53",
+    "series": "ref_psalms",
+    "text": "Defectio tenuit me pro peccatoribus derelinquentibus legem tuam."
+  },
+  {
+    "uid": -968543786007305622,
+    "cluster": "-645923198972920961_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 201,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -645923198972920961,
+        "begin": 0,
+        "end": 64
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_118:53_higden-dist-p-5EqPj5Is",
+    "series": "distinctiones",
+    "text": "Item, quesitum fuit qui essent homines qui sepius mentirentur. Et responsum est quod sacerdotes et clerici eo quod cotidie dicant in : Defectio tenuit me, pro peccatoribus derelinquentibus legem tuam ."
+  },
+  {
+    "uid": 6614996827318880845,
+    "cluster": "6614996827318880845_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 2,
+    "end": 79,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_106:6",
+    "series": "ref_psalms",
+    "text": "t clamaverunt ad Dominum cum tribularentur et de necessitatibus eorum eripuit"
+  },
+  {
+    "uid": -1824379111611148304,
+    "cluster": "6614996827318880845_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 461,
+    "end": 539,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 6614996827318880845,
+        "begin": 2,
+        "end": 79
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_106:6_higden-dist-p-47XSF4AA",
+    "series": "distinctiones",
+    "text": ": Clamauerunt ad Dominum cum tribularentur, et de necessitatibus eorum eripuit"
+  },
+  {
+    "uid": 5090266609682649217,
+    "cluster": "5090266609682649217_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 60,
+    "boiler": false,
+    "src": [],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_118:68",
+    "series": "ref_psalms",
+    "text": "Bonus es tu et in bonitate tua doce me iustificationes tuas."
+  },
+  {
+    "uid": -6880090340978967516,
+    "cluster": "5090266609682649217_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 272,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 5090266609682649217,
+        "begin": 0,
+        "end": 60
+      }
+    ],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_118:68_higden-dist-p-gFD18Y3R",
+    "series": "distinctiones",
+    "text": "Quartum est bonum sapientie, de quo, : Bonum mihi lex oris tui . Hoc bonum ligat ad docendum, sicut multiplicacio fructum ligat ad seminandum, 2 Tim. 4[:7]: Bonum certamen certaui, cursum [consummaui] , etc. : Bonus es tu, et in bonitate tua doce me iustificationes tuas ."
+  },
+  {
+    "uid": 6253697147635733662,
+    "cluster": "5090266609682649217_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 272,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 5090266609682649217,
+        "begin": 0,
+        "end": 60
+      }
+    ],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_118:72_higden-dist-p-gFD18Y3R",
+    "series": "distinctiones",
+    "text": "Quartum est bonum sapientie, de quo, : Bonum mihi lex oris tui . Hoc bonum ligat ad docendum, sicut multiplicacio fructum ligat ad seminandum, 2 Tim. 4[:7]: Bonum certamen certaui, cursum [consummaui] , etc. : Bonus es tu, et in bonitate tua doce me iustificationes tuas ."
+  },
+  {
+    "uid": -9129775968361771658,
+    "cluster": "-9129775968361771658_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 84,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_15:8",
+    "series": "ref_psalms",
+    "text": "Providebam Dominum in conspectu meo semper quoniam a dextris est mihi nec commovear."
+  },
+  {
+    "uid": 756070216745835159,
+    "cluster": "-9129775968361771658_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 105,
+    "end": 191,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -9129775968361771658,
+        "begin": 0,
+        "end": 84
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_15:8_id4044",
+    "series": "distinctiones",
+    "text": " Prouidebam Dominum in conspectu meo semper: quoniam a dextris est mihi, ne commouear "
+  },
+  {
+    "uid": -5902910573235420526,
+    "cluster": "-5902910573235420526_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 60,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_111:7",
+    "series": "ref_psalms",
+    "text": "In memoria eterna erit iustus ab auditione mala non timebit."
+  },
+  {
+    "uid": -1021433959402818405,
+    "cluster": "-5902910573235420526_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 179,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -5902910573235420526,
+        "begin": 0,
+        "end": 60
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_111:7_id7981",
+    "series": "distinctiones",
+    "text": "Securitas sine timore Sap. 3:1: iustorum anime in manu Dei sunt, et non tangent illos tormenta malitie. Ps. {111}:7: In memoria eterna erit iustus, ab auditione mala non timebit ."
+  },
+  {
+    "uid": -7141179803776264967,
+    "cluster": "-7141179803776264967_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 72,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_118:76",
+    "series": "ref_psalms",
+    "text": "Fiat misericordia tua ut consoletur me secundum eloquium tuum servo tuo."
+  },
+  {
+    "uid": 1599105416308950025,
+    "cluster": "-7141179803776264967_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 125,
+    "end": 499,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -7141179803776264967,
+        "begin": 0,
+        "end": 72
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_118:76_higden-dist-p-i131GOy6",
+    "series": "distinctiones",
+    "text": "blandiatur , filio ita ego consolabor uos, et in Ierusalem consolabimini . In presenti mater non blanditur filio nisi quando benefacit ita nec nos Deus in presenti nisi quando benefaciamus, set in Ierusalem, id est, in celo quando non poterimus malefacere. De eius consolacione presenti, dicitur in : Fiat misericordia tua ut consoletur me, secundum eloquium tuum seruo tuo "
+  },
+  {
+    "uid": 7171685621783911522,
+    "cluster": "7171685621783911522_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 85,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_2:8",
+    "series": "ref_psalms",
+    "text": "Postula a me et dabo tibi gentes hereditatem tuam et possessionem tuam terminos terre"
+  },
+  {
+    "uid": 5047462623662227393,
+    "cluster": "7171685621783911522_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 640,
+    "end": 1027,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 7171685621783911522,
+        "begin": 0,
+        "end": 85
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_2:8_gregorianum-p-YS28rx82",
+    "series": "distinctiones",
+    "text": "ntiam cognosceret, salsuginem protulerat: quia nullam uiriditatem boni intellectus proferens peruersa sapiebat. Domum ergo in solitudine, tabernaculum in terra salsuginis accepit Dominus: quia incarnatus pro hominibus derelicta gentilitatis corda possedit. Unde ei Patris uoce per Psalmistam dicitur: Postula a me, et dabo tibi gentes hereditatem tuam, et possessionem tuam terminos terr"
+  },
+  {
+    "uid": 5216333242105014125,
+    "cluster": "5216333242105014125_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 72,
+    "boiler": false,
+    "src": [],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_61:8",
+    "series": "ref_psalms",
+    "text": "In Deo salutare meum et gloria mea Deus auxilii mei et spes mea in Deo e"
+  },
+  {
+    "uid": 2206526732919788301,
+    "cluster": "5216333242105014125_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 253,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 5216333242105014125,
+        "begin": 0,
+        "end": 72
+      }
+    ],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_61:8_id3677",
+    "series": "distinctiones",
+    "text": "In Deum debet sperare, quia quia potens et beneficus. : Quoniam Deus magnus Dominus, et rex magnus, propter quod dicitur Deus maiestatis deponente aut et benigno sperandus est. : In Deo salutare meum et gloria mea, Deus auxilii mei et spes mea . Sed heu"
+  },
+  {
+    "uid": 2876591418702601328,
+    "cluster": "5216333242105014125_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 253,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 5216333242105014125,
+        "begin": 0,
+        "end": 72
+      }
+    ],
+    "size": 3,
+    "pboiler": 0.0,
+    "id": "Ps_94:3_id3677",
+    "series": "distinctiones",
+    "text": "In Deum debet sperare, quia quia potens et beneficus. : Quoniam Deus magnus Dominus, et rex magnus, propter quod dicitur Deus maiestatis deponente aut et benigno sperandus est. : In Deo salutare meum et gloria mea, Deus auxilii mei et spes mea . Sed heu"
+  },
+  {
+    "uid": 1361346638737455104,
+    "cluster": "1361346638737455104_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 65,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_84:8",
+    "series": "ref_psalms",
+    "text": "Ostende nobis Domine misericordiam tuam et salutare tuum da nobis"
+  },
+  {
+    "uid": 5408314001501553616,
+    "cluster": "1361346638737455104_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 1272,
+    "end": 1640,
+    "boiler": false,
+    "src": [
+      {
+        "uid": 1361346638737455104,
+        "begin": 0,
+        "end": 65
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_84:8_gregorianum-p-31j5iS67",
+    "series": "distinctiones",
+    "text": "bat, quem se moriens exspectare perhibebat. Ardebat ignis, cum Moyses diceret: Si inueni gratiam in conspectu tuo, ostende mihi temetipsum, ut uideam te Exod. XXXIV, 9 . Ardebat ignis in mente, cum Dauid diceret: Sitiuit anima mea ad Deum uiuum. Psal. XLI, 3. Qui incarnationem Uerbi desiderans, ait: Ostende nobis, Domine, misericordiam tuam, et salutare tuum da nobi"
+  },
+  {
+    "uid": -8170053233017800589,
+    "cluster": "-8170053233017800589_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 67,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_37:9",
+    "series": "ref_psalms",
+    "text": "Afflictus sum et humiliatus sum nimis rugiebam a gemitu cordis mei."
+  },
+  {
+    "uid": 8241491702374495426,
+    "cluster": "-8170053233017800589_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 129,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -8170053233017800589,
+        "begin": 0,
+        "end": 67
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_37:9_id6412",
+    "series": "distinctiones",
+    "text": "Primus contritionis sic gemit latro comprehensus in furto. : Afflictus sum et humiliatus sum nimis rugiebam a gemitu cordis mei ."
+  },
+  {
+    "uid": -8252854731313377792,
+    "cluster": "-8252854731313377792_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 78,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_84:9",
+    "series": "ref_psalms",
+    "text": "Audiam quid loquatur in me Dominus Deus quoniam loquetur pacem in plebem suam."
+  },
+  {
+    "uid": 8222329848506222138,
+    "cluster": "-8252854731313377792_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 348,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -8252854731313377792,
+        "begin": 0,
+        "end": 78
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_84:9_higden-dist-p-5Xo14712",
+    "series": "distinctiones",
+    "text": "Set audienda utilia et precipue uerba Dei quia ipsa sanant a culpa, sic ergo audit uerba medici, Iob [42:5-6] uel auditu auris audiui te, et sequitur, Iccirco , reprehendo me . Secundo, quia reconsiliant in genera sicut exul libenter audit uerba de reconsiliacione; : Audiam quid loquatur in me Dominus Deus, quoniam loquetur pacem in plebem suam ."
+  },
+  {
+    "uid": -3823054832773551915,
+    "cluster": "-3823054832773551915_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 98,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_111:9",
+    "series": "ref_psalms",
+    "text": "Dispersit dedit pauperibus iustitia eius manet in seculum seculi cornu eius exaltabitur in gloria."
+  },
+  {
+    "uid": -5566224729081847957,
+    "cluster": "-3823054832773551915_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 326,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -3823054832773551915,
+        "begin": 0,
+        "end": 98
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_111:9_id6549",
+    "series": "distinctiones",
+    "text": "Secundo per multiplicationem misericordie. Sicut enim homines per munera et conuiuia acquirunt sibi gloriam apud mundum sic misericordes et caritatiui apud Deum, sicut sapientia respicet fidem, ita misericordia caritatem. : Dispersit, dedit pauperibus, iustitia eius manet in seculum seculi, cornu eius exaltabitur in gloria ."
+  }
+]

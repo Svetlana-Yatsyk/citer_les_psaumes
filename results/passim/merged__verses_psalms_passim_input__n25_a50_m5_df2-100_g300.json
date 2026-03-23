@@ -1,0 +1,98 @@
+[
+  {
+    "uid": -1748979172097032744,
+    "cluster": "-1748979172097032744_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 81,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_118:133",
+    "series": "ref_psalms",
+    "text": "Gressus meos dirige secundum eloquium tuum et non dominetur mei omnis iniustitia."
+  },
+  {
+    "uid": 206074771956820778,
+    "cluster": "-1748979172097032744_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 149,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -1748979172097032744,
+        "begin": 0,
+        "end": 81
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_118:130_id5216",
+    "series": "distinctiones",
+    "text": "Declaratio sermonum tuorum illuminat, et intellectum dat paruulis. Gressus meos dirige secundum eloquium tuum, et non dominetur mei omnis iniustitia."
+  },
+  {
+    "uid": -6434838344361892723,
+    "cluster": "-6434838344361892723_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 84,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_79:18",
+    "series": "ref_psalms",
+    "text": "Fiat manus tua super virum dextere tue et super filium hominis quem confirmasti tibi"
+  },
+  {
+    "uid": -317527401966080627,
+    "cluster": "-6434838344361892723_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 85,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -6434838344361892723,
+        "begin": 0,
+        "end": 84
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_79:18_gregorianum-p-g702s3ya",
+    "series": "distinctiones",
+    "text": "Fiat manus tua super uirum dextere tue, et super filium hominis quem confirmasti tibi"
+  },
+  {
+    "uid": -2029081153055339141,
+    "cluster": "-2029081153055339141_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 71,
+    "boiler": false,
+    "src": [],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_83:5",
+    "series": "ref_psalms",
+    "text": "Beati qui habitant in domo tua Domine in secula seculorum laudabunt te."
+  },
+  {
+    "uid": 6202216980416253125,
+    "cluster": "-2029081153055339141_passim_out_n25_a50_m5_df2-100_g300",
+    "begin": 0,
+    "end": 137,
+    "boiler": false,
+    "src": [
+      {
+        "uid": -2029081153055339141,
+        "begin": 0,
+        "end": 71
+      }
+    ],
+    "size": 2,
+    "pboiler": 0.0,
+    "id": "Ps_121:1_id3701",
+    "series": "distinctiones",
+    "text": "Letatus sum in his que dicta sunt mihi: in domum Domini ibimus. Beati qui habitant in domo tua, Domine; in secula seculorum laudabunt te."
+  }
+]
