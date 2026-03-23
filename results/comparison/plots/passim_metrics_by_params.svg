@@ -4,116 +4,116 @@
 <line x1="90" y1="490" x2="2400" y2="490" stroke="#333" stroke-width="1.5"/>
 <line x1="90" y1="70" x2="90" y2="490" stroke="#333" stroke-width="1.5"/>
 <line x1="90" y1="490.00" x2="2400" y2="490.00" stroke="#d9d9d9" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="80.00" y="494.00" font-size="10" fill="#555" text-anchor="end">0.0%</text>
+<text x="80.00" y="494.00" font-size="10" fill="#555" text-anchor="end">0.00</text>
 <line x1="90" y1="385.00" x2="2400" y2="385.00" stroke="#d9d9d9" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="80.00" y="389.00" font-size="10" fill="#555" text-anchor="end">25.0%</text>
+<text x="80.00" y="389.00" font-size="10" fill="#555" text-anchor="end">0.25</text>
 <line x1="90" y1="280.00" x2="2400" y2="280.00" stroke="#d9d9d9" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="80.00" y="284.00" font-size="10" fill="#555" text-anchor="end">50.0%</text>
+<text x="80.00" y="284.00" font-size="10" fill="#555" text-anchor="end">0.50</text>
 <line x1="90" y1="175.00" x2="2400" y2="175.00" stroke="#d9d9d9" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="80.00" y="179.00" font-size="10" fill="#555" text-anchor="end">75.0%</text>
+<text x="80.00" y="179.00" font-size="10" fill="#555" text-anchor="end">0.75</text>
 <line x1="90" y1="70.00" x2="2400" y2="70.00" stroke="#d9d9d9" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="80.00" y="74.00" font-size="10" fill="#555" text-anchor="end">100.0%</text>
-<text x="28.00" y="280.00" font-size="12" fill="#333" text-anchor="middle" transform="rotate(-90 28 280.00)">Percent</text>
+<text x="80.00" y="74.00" font-size="10" fill="#555" text-anchor="end">1.00</text>
+<text x="28.00" y="280.00" font-size="12" fill="#333" text-anchor="middle" transform="rotate(-90 28 280.00)">Score</text>
 <text x="1230.00" y="756.00" font-size="13" fill="#333" text-anchor="middle">Parameter configuration</text>
 <polyline fill="none" stroke="#1b9e77" stroke-width="2.5" points="90.00,313.33 244.00,105.49 398.00,341.94 552.00,193.26 706.00,144.43 860.00,86.47 1014.00,171.20 1168.00,109.62 1322.00,143.58 1476.00,165.20 1630.00,211.69 1784.00,227.50 1938.00,168.00 2092.00,70.00 2246.00,214.38 2400.00,350.00"/>
 <circle cx="90.00" cy="313.33" r="4" fill="#1b9e77"/>
-<text x="90.00" y="303.33" font-size="9" fill="#1b9e77" text-anchor="middle">42.1%</text>
+<text x="90.00" y="303.33" font-size="9" fill="#1b9e77" text-anchor="middle">0.42</text>
 <circle cx="244.00" cy="105.49" r="4" fill="#1b9e77"/>
-<text x="244.00" y="95.49" font-size="9" fill="#1b9e77" text-anchor="middle">91.5%</text>
+<text x="244.00" y="95.49" font-size="9" fill="#1b9e77" text-anchor="middle">0.92</text>
 <circle cx="398.00" cy="341.94" r="4" fill="#1b9e77"/>
-<text x="398.00" y="331.94" font-size="9" fill="#1b9e77" text-anchor="middle">35.3%</text>
+<text x="398.00" y="331.94" font-size="9" fill="#1b9e77" text-anchor="middle">0.35</text>
 <circle cx="552.00" cy="193.26" r="4" fill="#1b9e77"/>
-<text x="552.00" y="183.26" font-size="9" fill="#1b9e77" text-anchor="middle">70.7%</text>
+<text x="552.00" y="183.26" font-size="9" fill="#1b9e77" text-anchor="middle">0.71</text>
 <circle cx="706.00" cy="144.43" r="4" fill="#1b9e77"/>
-<text x="706.00" y="134.43" font-size="9" fill="#1b9e77" text-anchor="middle">82.3%</text>
+<text x="706.00" y="134.43" font-size="9" fill="#1b9e77" text-anchor="middle">0.82</text>
 <circle cx="860.00" cy="86.47" r="4" fill="#1b9e77"/>
-<text x="860.00" y="76.47" font-size="9" fill="#1b9e77" text-anchor="middle">96.1%</text>
+<text x="860.00" y="76.47" font-size="9" fill="#1b9e77" text-anchor="middle">0.96</text>
 <circle cx="1014.00" cy="171.20" r="4" fill="#1b9e77"/>
-<text x="1014.00" y="161.20" font-size="9" fill="#1b9e77" text-anchor="middle">75.9%</text>
+<text x="1014.00" y="161.20" font-size="9" fill="#1b9e77" text-anchor="middle">0.76</text>
 <circle cx="1168.00" cy="109.62" r="4" fill="#1b9e77"/>
-<text x="1168.00" y="99.62" font-size="9" fill="#1b9e77" text-anchor="middle">90.6%</text>
+<text x="1168.00" y="99.62" font-size="9" fill="#1b9e77" text-anchor="middle">0.91</text>
 <circle cx="1322.00" cy="143.58" r="4" fill="#1b9e77"/>
-<text x="1322.00" y="133.58" font-size="9" fill="#1b9e77" text-anchor="middle">82.5%</text>
+<text x="1322.00" y="133.58" font-size="9" fill="#1b9e77" text-anchor="middle">0.82</text>
 <circle cx="1476.00" cy="165.20" r="4" fill="#1b9e77"/>
-<text x="1476.00" y="155.20" font-size="9" fill="#1b9e77" text-anchor="middle">77.3%</text>
+<text x="1476.00" y="155.20" font-size="9" fill="#1b9e77" text-anchor="middle">0.77</text>
 <circle cx="1630.00" cy="211.69" r="4" fill="#1b9e77"/>
-<text x="1630.00" y="201.69" font-size="9" fill="#1b9e77" text-anchor="middle">66.3%</text>
+<text x="1630.00" y="201.69" font-size="9" fill="#1b9e77" text-anchor="middle">0.66</text>
 <circle cx="1784.00" cy="227.50" r="4" fill="#1b9e77"/>
-<text x="1784.00" y="217.50" font-size="9" fill="#1b9e77" text-anchor="middle">62.5%</text>
+<text x="1784.00" y="217.50" font-size="9" fill="#1b9e77" text-anchor="middle">0.62</text>
 <circle cx="1938.00" cy="168.00" r="4" fill="#1b9e77"/>
-<text x="1938.00" y="158.00" font-size="9" fill="#1b9e77" text-anchor="middle">76.7%</text>
+<text x="1938.00" y="158.00" font-size="9" fill="#1b9e77" text-anchor="middle">0.77</text>
 <circle cx="2092.00" cy="70.00" r="4" fill="#1b9e77"/>
-<text x="2092.00" y="60.00" font-size="9" fill="#1b9e77" text-anchor="middle">100.0%</text>
+<text x="2092.00" y="60.00" font-size="9" fill="#1b9e77" text-anchor="middle">1.00</text>
 <circle cx="2246.00" cy="214.38" r="4" fill="#1b9e77"/>
-<text x="2246.00" y="204.38" font-size="9" fill="#1b9e77" text-anchor="middle">65.6%</text>
+<text x="2246.00" y="204.38" font-size="9" fill="#1b9e77" text-anchor="middle">0.66</text>
 <circle cx="2400.00" cy="350.00" r="4" fill="#1b9e77"/>
-<text x="2400.00" y="340.00" font-size="9" fill="#1b9e77" text-anchor="middle">33.3%</text>
+<text x="2400.00" y="340.00" font-size="9" fill="#1b9e77" text-anchor="middle">0.33</text>
 <polyline fill="none" stroke="#d95f02" stroke-width="2.5" points="90.00,477.18 244.00,474.27 398.00,478.33 552.00,474.52 706.00,458.55 860.00,478.15 1014.00,459.98 1168.00,478.56 1322.00,463.08 1476.00,476.18 1630.00,463.79 1784.00,476.90 1938.00,473.56 2092.00,489.29 2246.00,474.99 2400.00,489.76"/>
 <circle cx="90.00" cy="477.18" r="4" fill="#d95f02"/>
-<text x="90.00" y="467.18" font-size="9" fill="#d95f02" text-anchor="middle">3.1%</text>
+<text x="90.00" y="467.18" font-size="9" fill="#d95f02" text-anchor="middle">0.03</text>
 <circle cx="244.00" cy="474.27" r="4" fill="#d95f02"/>
-<text x="244.00" y="464.27" font-size="9" fill="#d95f02" text-anchor="middle">3.7%</text>
+<text x="244.00" y="464.27" font-size="9" fill="#d95f02" text-anchor="middle">0.04</text>
 <circle cx="398.00" cy="478.33" r="4" fill="#d95f02"/>
-<text x="398.00" y="468.33" font-size="9" fill="#d95f02" text-anchor="middle">2.8%</text>
+<text x="398.00" y="468.33" font-size="9" fill="#d95f02" text-anchor="middle">0.03</text>
 <circle cx="552.00" cy="474.52" r="4" fill="#d95f02"/>
-<text x="552.00" y="464.52" font-size="9" fill="#d95f02" text-anchor="middle">3.7%</text>
+<text x="552.00" y="464.52" font-size="9" fill="#d95f02" text-anchor="middle">0.04</text>
 <circle cx="706.00" cy="458.55" r="4" fill="#d95f02"/>
-<text x="706.00" y="448.55" font-size="9" fill="#d95f02" text-anchor="middle">7.5%</text>
+<text x="706.00" y="448.55" font-size="9" fill="#d95f02" text-anchor="middle">0.07</text>
 <circle cx="860.00" cy="478.15" r="4" fill="#d95f02"/>
-<text x="860.00" y="468.15" font-size="9" fill="#d95f02" text-anchor="middle">2.8%</text>
+<text x="860.00" y="468.15" font-size="9" fill="#d95f02" text-anchor="middle">0.03</text>
 <circle cx="1014.00" cy="459.98" r="4" fill="#d95f02"/>
-<text x="1014.00" y="449.98" font-size="9" fill="#d95f02" text-anchor="middle">7.1%</text>
+<text x="1014.00" y="449.98" font-size="9" fill="#d95f02" text-anchor="middle">0.07</text>
 <circle cx="1168.00" cy="478.56" r="4" fill="#d95f02"/>
-<text x="1168.00" y="468.56" font-size="9" fill="#d95f02" text-anchor="middle">2.7%</text>
+<text x="1168.00" y="468.56" font-size="9" fill="#d95f02" text-anchor="middle">0.03</text>
 <circle cx="1322.00" cy="463.08" r="4" fill="#d95f02"/>
-<text x="1322.00" y="453.08" font-size="9" fill="#d95f02" text-anchor="middle">6.4%</text>
+<text x="1322.00" y="453.08" font-size="9" fill="#d95f02" text-anchor="middle">0.06</text>
 <circle cx="1476.00" cy="476.18" r="4" fill="#d95f02"/>
-<text x="1476.00" y="466.18" font-size="9" fill="#d95f02" text-anchor="middle">3.3%</text>
+<text x="1476.00" y="466.18" font-size="9" fill="#d95f02" text-anchor="middle">0.03</text>
 <circle cx="1630.00" cy="463.79" r="4" fill="#d95f02"/>
-<text x="1630.00" y="453.79" font-size="9" fill="#d95f02" text-anchor="middle">6.2%</text>
+<text x="1630.00" y="453.79" font-size="9" fill="#d95f02" text-anchor="middle">0.06</text>
 <circle cx="1784.00" cy="476.90" r="4" fill="#d95f02"/>
-<text x="1784.00" y="466.90" font-size="9" fill="#d95f02" text-anchor="middle">3.1%</text>
+<text x="1784.00" y="466.90" font-size="9" fill="#d95f02" text-anchor="middle">0.03</text>
 <circle cx="1938.00" cy="473.56" r="4" fill="#d95f02"/>
-<text x="1938.00" y="463.56" font-size="9" fill="#d95f02" text-anchor="middle">3.9%</text>
+<text x="1938.00" y="463.56" font-size="9" fill="#d95f02" text-anchor="middle">0.04</text>
 <circle cx="2092.00" cy="489.29" r="4" fill="#d95f02"/>
-<text x="2092.00" y="479.29" font-size="9" fill="#d95f02" text-anchor="middle">0.2%</text>
+<text x="2092.00" y="479.29" font-size="9" fill="#d95f02" text-anchor="middle">0.00</text>
 <circle cx="2246.00" cy="474.99" r="4" fill="#d95f02"/>
-<text x="2246.00" y="464.99" font-size="9" fill="#d95f02" text-anchor="middle">3.6%</text>
+<text x="2246.00" y="464.99" font-size="9" fill="#d95f02" text-anchor="middle">0.04</text>
 <circle cx="2400.00" cy="489.76" r="4" fill="#d95f02"/>
-<text x="2400.00" y="479.76" font-size="9" fill="#d95f02" text-anchor="middle">0.1%</text>
+<text x="2400.00" y="479.76" font-size="9" fill="#d95f02" text-anchor="middle">0.00</text>
 <polyline fill="none" stroke="#7570b3" stroke-width="2.5" points="90.00,466.09 244.00,459.78 398.00,468.36 552.00,460.57 706.00,432.34 860.00,466.97 1014.00,435.13 1168.00,467.80 1322.00,440.04 1476.00,463.49 1630.00,442.10 1784.00,465.04 1938.00,458.72 2092.00,488.57 2246.00,461.53 2400.00,489.52"/>
 <circle cx="90.00" cy="466.09" r="4" fill="#7570b3"/>
-<text x="90.00" y="456.09" font-size="9" fill="#7570b3" text-anchor="middle">5.7%</text>
+<text x="90.00" y="456.09" font-size="9" fill="#7570b3" text-anchor="middle">0.06</text>
 <circle cx="244.00" cy="459.78" r="4" fill="#7570b3"/>
-<text x="244.00" y="449.78" font-size="9" fill="#7570b3" text-anchor="middle">7.2%</text>
+<text x="244.00" y="449.78" font-size="9" fill="#7570b3" text-anchor="middle">0.07</text>
 <circle cx="398.00" cy="468.36" r="4" fill="#7570b3"/>
-<text x="398.00" y="458.36" font-size="9" fill="#7570b3" text-anchor="middle">5.2%</text>
+<text x="398.00" y="458.36" font-size="9" fill="#7570b3" text-anchor="middle">0.05</text>
 <circle cx="552.00" cy="460.57" r="4" fill="#7570b3"/>
-<text x="552.00" y="450.57" font-size="9" fill="#7570b3" text-anchor="middle">7.0%</text>
+<text x="552.00" y="450.57" font-size="9" fill="#7570b3" text-anchor="middle">0.07</text>
 <circle cx="706.00" cy="432.34" r="4" fill="#7570b3"/>
-<text x="706.00" y="422.34" font-size="9" fill="#7570b3" text-anchor="middle">13.7%</text>
+<text x="706.00" y="422.34" font-size="9" fill="#7570b3" text-anchor="middle">0.14</text>
 <circle cx="860.00" cy="466.97" r="4" fill="#7570b3"/>
-<text x="860.00" y="456.97" font-size="9" fill="#7570b3" text-anchor="middle">5.5%</text>
+<text x="860.00" y="456.97" font-size="9" fill="#7570b3" text-anchor="middle">0.05</text>
 <circle cx="1014.00" cy="435.13" r="4" fill="#7570b3"/>
-<text x="1014.00" y="425.13" font-size="9" fill="#7570b3" text-anchor="middle">13.1%</text>
+<text x="1014.00" y="425.13" font-size="9" fill="#7570b3" text-anchor="middle">0.13</text>
 <circle cx="1168.00" cy="467.80" r="4" fill="#7570b3"/>
-<text x="1168.00" y="457.80" font-size="9" fill="#7570b3" text-anchor="middle">5.3%</text>
+<text x="1168.00" y="457.80" font-size="9" fill="#7570b3" text-anchor="middle">0.05</text>
 <circle cx="1322.00" cy="440.04" r="4" fill="#7570b3"/>
-<text x="1322.00" y="430.04" font-size="9" fill="#7570b3" text-anchor="middle">11.9%</text>
+<text x="1322.00" y="430.04" font-size="9" fill="#7570b3" text-anchor="middle">0.12</text>
 <circle cx="1476.00" cy="463.49" r="4" fill="#7570b3"/>
-<text x="1476.00" y="453.49" font-size="9" fill="#7570b3" text-anchor="middle">6.3%</text>
+<text x="1476.00" y="453.49" font-size="9" fill="#7570b3" text-anchor="middle">0.06</text>
 <circle cx="1630.00" cy="442.10" r="4" fill="#7570b3"/>
-<text x="1630.00" y="432.10" font-size="9" fill="#7570b3" text-anchor="middle">11.4%</text>
+<text x="1630.00" y="432.10" font-size="9" fill="#7570b3" text-anchor="middle">0.11</text>
 <circle cx="1784.00" cy="465.04" r="4" fill="#7570b3"/>
-<text x="1784.00" y="455.04" font-size="9" fill="#7570b3" text-anchor="middle">5.9%</text>
+<text x="1784.00" y="455.04" font-size="9" fill="#7570b3" text-anchor="middle">0.06</text>
 <circle cx="1938.00" cy="458.72" r="4" fill="#7570b3"/>
-<text x="1938.00" y="448.72" font-size="9" fill="#7570b3" text-anchor="middle">7.4%</text>
+<text x="1938.00" y="448.72" font-size="9" fill="#7570b3" text-anchor="middle">0.07</text>
 <circle cx="2092.00" cy="488.57" r="4" fill="#7570b3"/>
-<text x="2092.00" y="478.57" font-size="9" fill="#7570b3" text-anchor="middle">0.3%</text>
+<text x="2092.00" y="478.57" font-size="9" fill="#7570b3" text-anchor="middle">0.00</text>
 <circle cx="2246.00" cy="461.53" r="4" fill="#7570b3"/>
-<text x="2246.00" y="451.53" font-size="9" fill="#7570b3" text-anchor="middle">6.8%</text>
+<text x="2246.00" y="451.53" font-size="9" fill="#7570b3" text-anchor="middle">0.07</text>
 <circle cx="2400.00" cy="489.52" r="4" fill="#7570b3"/>
-<text x="2400.00" y="479.52" font-size="9" fill="#7570b3" text-anchor="middle">0.1%</text>
+<text x="2400.00" y="479.52" font-size="9" fill="#7570b3" text-anchor="middle">0.00</text>
 <line x1="90.00" y1="490" x2="90.00" y2="496" stroke="#333" stroke-width="1"/>
 <line x1="244.00" y1="490" x2="244.00" y2="496" stroke="#333" stroke-width="1"/>
 <line x1="398.00" y1="490" x2="398.00" y2="496" stroke="#333" stroke-width="1"/>

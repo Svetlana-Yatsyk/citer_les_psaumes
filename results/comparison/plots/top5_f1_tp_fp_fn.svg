@@ -1,56 +1,54 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760">
 <rect width="100%" height="100%" fill="white"/>
-<text x="700.00" y="34.00" font-size="22" fill="#111" text-anchor="middle">Top-5 configurations by F1: TP / FP / FN counts</text>
+<text x="700.00" y="34.00" font-size="22" fill="#111" text-anchor="middle">Top-5 configurations by F1: TP / FP / FN share</text>
 <line x1="90" y1="480" x2="1340" y2="480" stroke="#333" stroke-width="1.5"/>
 <line x1="90" y1="70" x2="90" y2="480" stroke="#333" stroke-width="1.5"/>
 <line x1="90" y1="480.00" x2="1340" y2="480.00" stroke="#d9d9d9" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="80.00" y="484.00" font-size="10" fill="#555" text-anchor="end">0</text>
-<line x1="90" y1="398.00" x2="1340" y2="398.00" stroke="#d9d9d9" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="80.00" y="402.00" font-size="10" fill="#555" text-anchor="end">210</text>
-<line x1="90" y1="316.00" x2="1340" y2="316.00" stroke="#d9d9d9" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="80.00" y="320.00" font-size="10" fill="#555" text-anchor="end">420</text>
-<line x1="90" y1="234.00" x2="1340" y2="234.00" stroke="#d9d9d9" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="80.00" y="238.00" font-size="10" fill="#555" text-anchor="end">630</text>
-<line x1="90" y1="152.00" x2="1340" y2="152.00" stroke="#d9d9d9" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="80.00" y="156.00" font-size="10" fill="#555" text-anchor="end">840</text>
+<text x="80.00" y="484.00" font-size="10" fill="#555" text-anchor="end">0.0%</text>
+<line x1="90" y1="377.50" x2="1340" y2="377.50" stroke="#d9d9d9" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="80.00" y="381.50" font-size="10" fill="#555" text-anchor="end">25.0%</text>
+<line x1="90" y1="275.00" x2="1340" y2="275.00" stroke="#d9d9d9" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="80.00" y="279.00" font-size="10" fill="#555" text-anchor="end">50.0%</text>
+<line x1="90" y1="172.50" x2="1340" y2="172.50" stroke="#d9d9d9" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="80.00" y="176.50" font-size="10" fill="#555" text-anchor="end">75.0%</text>
 <line x1="90" y1="70.00" x2="1340" y2="70.00" stroke="#d9d9d9" stroke-width="1" stroke-dasharray="4 3"/>
-<text x="80.00" y="74.00" font-size="10" fill="#555" text-anchor="end">1050</text>
-<text x="28.00" y="275.00" font-size="12" fill="#333" text-anchor="middle" transform="rotate(-90 28 275.00)">Count</text>
+<text x="80.00" y="74.00" font-size="10" fill="#555" text-anchor="end">100.0%</text>
+<text x="28.00" y="275.00" font-size="12" fill="#333" text-anchor="middle" transform="rotate(-90 28 275.00)">Percent</text>
 <text x="700.00" y="736.00" font-size="13" fill="#333" text-anchor="middle">Top configurations</text>
-<rect x="155.00" y="123.50" width="37.00" height="356.50" fill="#2e8b57"/>
-<text x="173.50" y="115.50" font-size="9" fill="#2e8b57" text-anchor="middle">913</text>
-<rect x="195.00" y="368.32" width="37.00" height="111.68" fill="#d62728"/>
-<text x="213.50" y="360.32" font-size="9" fill="#d62728" text-anchor="middle">286</text>
-<rect x="235.00" y="144.58" width="37.00" height="335.42" fill="#7570b3"/>
-<text x="253.50" y="136.58" font-size="9" fill="#7570b3" text-anchor="middle">859</text>
+<rect x="155.00" y="298.11" width="37.00" height="181.89" fill="#2e8b57"/>
+<text x="173.50" y="290.11" font-size="9" fill="#2e8b57" text-anchor="middle">44.4%</text>
+<rect x="195.00" y="423.02" width="37.00" height="56.98" fill="#d62728"/>
+<text x="213.50" y="415.02" font-size="9" fill="#d62728" text-anchor="middle">13.9%</text>
+<rect x="235.00" y="308.87" width="37.00" height="171.13" fill="#7570b3"/>
+<text x="253.50" y="300.87" font-size="9" fill="#7570b3" text-anchor="middle">41.7%</text>
 <line x1="215.00" y1="480" x2="215.00" y2="486" stroke="#333" stroke-width="1"/>
-<rect x="405.00" y="126.62" width="37.00" height="353.38" fill="#2e8b57"/>
-<text x="423.50" y="118.62" font-size="9" fill="#2e8b57" text-anchor="middle">905</text>
-<rect x="445.00" y="370.28" width="37.00" height="109.72" fill="#d62728"/>
-<text x="463.50" y="362.28" font-size="9" fill="#d62728" text-anchor="middle">281</text>
-<rect x="485.00" y="141.46" width="37.00" height="338.54" fill="#7570b3"/>
-<text x="503.50" y="133.46" font-size="9" fill="#7570b3" text-anchor="middle">867</text>
+<rect x="405.00" y="299.26" width="37.00" height="180.74" fill="#2e8b57"/>
+<text x="423.50" y="291.26" font-size="9" fill="#2e8b57" text-anchor="middle">44.1%</text>
+<rect x="445.00" y="423.88" width="37.00" height="56.12" fill="#d62728"/>
+<text x="463.50" y="415.88" font-size="9" fill="#d62728" text-anchor="middle">13.7%</text>
+<rect x="485.00" y="306.85" width="37.00" height="173.15" fill="#7570b3"/>
+<text x="503.50" y="298.85" font-size="9" fill="#7570b3" text-anchor="middle">42.2%</text>
 <line x1="465.00" y1="480" x2="465.00" y2="486" stroke="#333" stroke-width="1"/>
-<rect x="655.00" y="134.82" width="37.00" height="345.18" fill="#2e8b57"/>
-<text x="673.50" y="126.82" font-size="9" fill="#2e8b57" text-anchor="middle">884</text>
-<rect x="695.00" y="374.18" width="37.00" height="105.82" fill="#d62728"/>
-<text x="713.50" y="366.18" font-size="9" fill="#d62728" text-anchor="middle">271</text>
-<rect x="735.00" y="133.26" width="37.00" height="346.74" fill="#7570b3"/>
-<text x="753.50" y="125.26" font-size="9" fill="#7570b3" text-anchor="middle">888</text>
+<rect x="655.00" y="302.59" width="37.00" height="177.41" fill="#2e8b57"/>
+<text x="673.50" y="294.59" font-size="9" fill="#2e8b57" text-anchor="middle">43.3%</text>
+<rect x="695.00" y="425.61" width="37.00" height="54.39" fill="#d62728"/>
+<text x="713.50" y="417.61" font-size="9" fill="#d62728" text-anchor="middle">13.3%</text>
+<rect x="735.00" y="301.79" width="37.00" height="178.21" fill="#7570b3"/>
+<text x="753.50" y="293.79" font-size="9" fill="#7570b3" text-anchor="middle">43.5%</text>
 <line x1="715.00" y1="480" x2="715.00" y2="486" stroke="#333" stroke-width="1"/>
-<rect x="905.00" y="141.07" width="37.00" height="338.93" fill="#2e8b57"/>
-<text x="923.50" y="133.07" font-size="9" fill="#2e8b57" text-anchor="middle">868</text>
-<rect x="945.00" y="385.90" width="37.00" height="94.10" fill="#d62728"/>
-<text x="963.50" y="377.90" font-size="9" fill="#d62728" text-anchor="middle">241</text>
-<rect x="985.00" y="127.01" width="37.00" height="352.99" fill="#7570b3"/>
-<text x="1003.50" y="119.01" font-size="9" fill="#7570b3" text-anchor="middle">904</text>
+<rect x="905.00" y="303.21" width="37.00" height="176.79" fill="#2e8b57"/>
+<text x="923.50" y="295.21" font-size="9" fill="#2e8b57" text-anchor="middle">43.1%</text>
+<rect x="945.00" y="430.91" width="37.00" height="49.09" fill="#d62728"/>
+<text x="963.50" y="422.91" font-size="9" fill="#d62728" text-anchor="middle">12.0%</text>
+<rect x="985.00" y="295.88" width="37.00" height="184.12" fill="#7570b3"/>
+<text x="1003.50" y="287.88" font-size="9" fill="#7570b3" text-anchor="middle">44.9%</text>
 <line x1="965.00" y1="480" x2="965.00" y2="486" stroke="#333" stroke-width="1"/>
-<rect x="1155.00" y="160.59" width="37.00" height="319.41" fill="#2e8b57"/>
-<text x="1173.50" y="152.59" font-size="9" fill="#2e8b57" text-anchor="middle">818</text>
-<rect x="1195.00" y="394.49" width="37.00" height="85.51" fill="#d62728"/>
-<text x="1213.50" y="386.49" font-size="9" fill="#d62728" text-anchor="middle">219</text>
-<rect x="1235.00" y="107.49" width="37.00" height="372.51" fill="#7570b3"/>
-<text x="1253.50" y="99.49" font-size="9" fill="#7570b3" text-anchor="middle">954</text>
+<rect x="1155.00" y="311.55" width="37.00" height="168.45" fill="#2e8b57"/>
+<text x="1173.50" y="303.55" font-size="9" fill="#2e8b57" text-anchor="middle">41.1%</text>
+<rect x="1195.00" y="434.90" width="37.00" height="45.10" fill="#d62728"/>
+<text x="1213.50" y="426.90" font-size="9" fill="#d62728" text-anchor="middle">11.0%</text>
+<rect x="1235.00" y="283.55" width="37.00" height="196.45" fill="#7570b3"/>
+<text x="1253.50" y="275.55" font-size="9" fill="#7570b3" text-anchor="middle">47.9%</text>
 <line x1="1215.00" y1="480" x2="1215.00" y2="486" stroke="#333" stroke-width="1"/>
 <text x="215.00" y="508" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 215.00 508)">TRACE | verses_in_psalms | word__s4__thr0.3</text>
 <text x="465.00" y="508" font-size="10" fill="#333" text-anchor="end" transform="rotate(-35 465.00 508)">TRACE | verses_in_psalms | word__s4__thr0.4</text>
